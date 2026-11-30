@@ -106,7 +106,7 @@ Admin › Yazılar › yeni: başlık, slug, **Özel sayfa adresi** `/yazi/<ad>/
 
 ## 10. Bildir
 - IndexNow canlı yayında otomatik (`yayinla.yml` log: `IndexNow: 200/202`).
-- Search Console (Chrome, `https://search.google.com/u/1/search-console`, üstteki URL denetimi çubuğu) → yeni URL için "Dizine eklenmesini iste". "Kota aşıldı" ise devam notuna yaz, ertesi gün.
+- Search Console (Chrome, `https://search.google.com/u/0/search-console`, üstteki URL denetimi çubuğu) → yeni URL için "Dizine eklenmesini iste". "Kota aşıldı" ise devam notuna yaz, ertesi gün.
 
 ## 11. Paylaş
 LinkedIn gönderi taslağı (sahibi yayınlar, sen yayınlamazsın): sorun → çözüm → sonuç, 3–6 kısa paragraf, sonda link. Tanıtım/hizmet dili yok. Taslağı mesajda ver.
