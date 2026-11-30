@@ -9,8 +9,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', 
 // Yayına girmemesi gereken işaretler: [DÜZENLE], [SÜRE], [ÖRNEK: …]. Önizlemede vurgulu görünür; yayinla.yml canlıya almaz.
 export const TODO_RE = /\[(DÜZENLE|SÜRE|ÖRNEK:[^\]]*)\]/g;
 const todo = (h) => h.replace(TODO_RE, '<mark class="yb-todo">[$1]</mark>');
-// Metinlerde **kalın** desteklenir.
-const md = (s) => todo(esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'));
+// Metinlerde **kalın** ve [dış link](https://…) desteklenir (dış link yeni sekmede açılır).
+const md = (s) => todo(esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>'));
 const ps = (arr = []) => arr.map((p) => `<p>${md(p)}</p>`).join('');
 const ext = (href) => (/^https?:/.test(href) ? ' target="_blank" rel="noopener"' : '');
 const seg = (name, label, options) => `<fieldset class="yz-seg"><legend class="yz-mono">${esc(label)}</legend><span class="yz-pill">${options.map((o, i) => `<label><input type="radio" name="${esc(name)}" value="${esc(o.key)}"${i === 0 ? ' checked' : ''}><span>${esc(o.label)}</span></label>`).join('')}</span></fieldset>`;

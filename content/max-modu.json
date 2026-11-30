@@ -1,0 +1,179 @@
+{
+  "format": "blok",
+  "_not": "Blok biçimli interaktif yazı. Üretim: scripts/build-yazi-blok.mjs. Tez (sahibi, 2026-11-30): Yapay zekada en üst düşünme modu (Max/XHigh) 2–6 kat pahalı ve birçok testte daha düşük skor veriyor; günlük işte Medium/High. Rakamlar dış kaynaktan (Priors & Artificial Analysis, 25 Kasım 2026; derleme @AdamHolterer); sahibi kaynak adı + link ile kullanılmasını onayladı (2026-11-30). Oran = skoru ≥1.5 puan düşen testlerin oranı, puan düşüşü değil. ÖRNEK yer tutucusu kalırsa canlıya alınmaz.",
+  "meta": {
+    "path": "/yazi/max-modu/",
+    "title": "Yapay Zekada “Max” Modunu Açmayı Bırak",
+    "seoTitle": "Yapay Zekada Max Modunu Açmayı Bırak",
+    "kapakBaslik": "*Max* modunu açmayı bırak",
+    "description": "Max düşünme modu 2–6 kat pahalı ve birçok testte skoru düşürüyor. Günlük işte neden Medium/High kullandığımı, Max’i ne zaman açtığımı anlatıyorum.",
+    "ogImage": "/yazi/max-modu/og.png",
+    "ogImageAlt": "Araç testi: Max modunu açmayı bırak.",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "readingMinutes": 4,
+    "kicker": "Araç testi",
+    "summaryLabel": "Özet",
+    "summary": [
+      "En üst düşünme modu (Max / XHigh), bir alt moda göre 1.7 ile 6.1 kat daha pahalı.",
+      "Yedi modelde, en üst modda skorun düştüğü testlerin oranı %6 ile %22 arasında.",
+      "Günlük işte Medium veya High yeterli. Max’i yalnız gerçekten zor, tek seferlik bir problemde açıyorum."
+    ],
+    "cover": {
+      "src": "/yazi/max-modu/kapak.webp",
+      "width": 1536,
+      "height": 864,
+      "bg": "#060C18",
+      "alt": "Koyu zeminde solda büyük harflerle “Araç testi: Max modunu açmayı bırak” yazısı. Sağda elinde kahve bardağı tutan bıyıklı maskot, üzerinde kırmızı çarpılı “MAX” yazan bir anahtarı parmağıyla kapatıyor."
+    },
+    "crumbs": { "label": "Sayfa yolu", "home": "Ana sayfa", "blog": "Yazılar" },
+    "share": { "label": "Bu yazıyı paylaş", "linkedin": "LinkedIn'de paylaş", "x": "X'te paylaş", "copy": "Linki kopyala", "native": "Paylaş" },
+    "_faq_not": "Yalnız yapılandırılmış veri (FAQPage). Cevaplar yazıda görünen cümlelerdir. Metin değişirse burayı da eşitle.",
+    "faq": [
+      { "q": "Yapay zekada Max düşünme modu daha iyi sonuç verir mi?", "a": "Yedi modelin hepsinde en üst modda skoru düşen testler var: %6 ile %22 arası. Bu modlar 1.7 ile 6.1 kat daha pahalı. Yani daha çok ödeyip bazen daha az alıyorsun." },
+      { "q": "Yapay zeka neden daha çok düşününce daha kötü sonuç veriyor?", "a": "Bu duruma aşırı düşünme (overthinking) deniyor. Model basit bir soruyu da uzun uzun düşünüyor. Doğru bulduğu cevabı yeniden sorguluyor. Bazen ilk doğru cevaptan uzaklaşıyor." },
+      { "q": "Günlük işlerde hangi düşünme modu kullanılmalı?", "a": "Günlük işlerde varsayılan Medium veya High. Max / XHigh’ı yalnız gerçekten zor, tek seferlik bir problemde açıyorum. Açtığımda da sonucu High ile karşılaştırıyorum." },
+      { "q": "Max modunu açmadan önce hangi sorular sorulmalı?", "a": "High’da denedim ve sonuç yetmedi mi? Bu tek seferlik bir iş mi? Yanlış cevabın bedeli, 2–6 kat ek maliyetten büyük mü? Üçüne de “evet” diyorsan Max’i aç. Değilse Medium veya High’da kal." }
+    ]
+  },
+  "ui": {
+    "navLabel": "Bölümler",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "copyFailed": "Kopyalanamadı, metni elle seç"
+  },
+  "sections": [
+    {
+      "id": "giris",
+      "num": "01",
+      "nav": "Max her zaman iyi değil",
+      "head": true,
+      "blocks": [
+        { "type": "summary" },
+        { "type": "prose", "paragraphs": [
+          "Çoğu yapay zeka aracında bir düşünme ayarı var: Low, Medium, High, bazılarında XHigh ve Max. Ayar yükseldikçe model, cevap vermeden önce daha uzun düşünüyor.",
+          "Uzun süre en üst modu açık tuttum. Mantığım basitti: Daha çok düşünen model, daha iyi cevap verir. Claude’da da öyle yaptım: E-posta taslağından kod düzeltmeye kadar hemen her işte Max açıktı.",
+          "Yeni bir test verisi bu varsayımı bozdu. En üst modda model daha pahalı çalışıyor. Birçok testte de daha düşük skor alıyor."
+        ] },
+        { "type": "poll", "question": "Sen genelde hangi modda çalışıyorsun?", "options": [
+          { "key": "dusuk", "label": "Low veya Medium", "reply": "Günlük iş için çoğu zaman yeterli. Aşağıdaki veriler de bunu destekliyor." },
+          { "key": "high", "label": "High", "reply": "Dengeli bir nokta. Aşağıdaki dört örnekte de zirve hiçbir zaman en üst modda değil." },
+          { "key": "max", "label": "Max / XHigh", "reply": "Ben de öyleydim. Aşağıdaki rakamlara bir bak." },
+          { "key": "bilmiyorum", "label": "Hiç değiştirmedim", "reply": "Çoğu araçta varsayılan zaten Medium veya High. Bu iyi bir başlangıç." }
+        ] }
+      ]
+    },
+    {
+      "id": "veriler",
+      "num": "02",
+      "nav": "Veriler ne diyor?",
+      "title": "Veriler ne diyor?",
+      "blocks": [
+        { "type": "prose", "paragraphs": [
+          "Yedi model, farklı düşünme modlarında onlarca testte ölçüldü. Aşağıdaki tablo şunu sayıyor: En üst moda geçince skorun en az 1.5 puan düştüğü testler."
+        ] },
+        { "type": "report", "label": "Göster", "note": "En üst modda skoru düşen testler", "options": [
+          { "key": "skor", "label": "Skor" },
+          { "key": "maliyet", "label": "Skor + maliyet" }
+        ], "cols": ["Model", "Skoru düşen test"],
+          "rows": [
+            { "task": "Claude Fable 5.2", "status": "10/45 (%22)", "tag": "risk", "tagLabel": "2.9 kat", "why": "high → max: 33¢ → 98¢" },
+            { "task": "Grok 4.7", "status": "7/41 (%17)", "tag": "risk", "tagLabel": "2.7 kat", "why": "low → xh: 15¢ → 39¢" },
+            { "task": "Gemini 4 Neon", "status": "5/31 (%16)", "tag": "risk", "tagLabel": "1.7 kat", "why": "high → xh: 7.8¢ → 13¢" },
+            { "task": "GPT-6.2 Astra", "status": "6/43 (%14)", "tag": "risk", "tagLabel": "1.9 kat", "why": "high → max: 14¢ → 27¢" },
+            { "task": "Claude Opus 5.5", "status": "6/50 (%12)", "tag": "risk", "tagLabel": "2.9 kat", "why": "high → max: 5.2¢ → 15¢" },
+            { "task": "GPT-6.2 Sol", "status": "3/42 (%7)", "tag": "risk", "tagLabel": "1.8 kat", "why": "high → max: 1.9¢ → 3.4¢" },
+            { "task": "Claude Sonnet 5.5", "status": "3/51 (%6)", "tag": "risk", "tagLabel": "6.1 kat", "why": "high → max: 2.5¢ → 15¢" }
+          ],
+          "caption": { "skor": "Yedi modelin hepsinde en üst modda skoru düşen testler var: **%6 ile %22** arası.", "maliyet": "Bu modlar **1.7 ile 6.1 kat** daha pahalı. Yani daha çok ödeyip bazen daha az alıyorsun." } },
+        { "type": "prose", "paragraphs": [
+          "Dikkat: Bu rakam puanın ne kadar düştüğü değil. Skorun düştüğü testlerin oranı. Claude Fable 5.2’de 45 testin 10’unda skor düştü.",
+          "Bu düşüş için ödenen fark da küçük değil. Claude Sonnet 5.5’te High’dan Max’e geçmek görev başı maliyeti 2.5¢’ten 15¢’e çıkarıyor: 6.1 kat.",
+          "Kaynak: [Artificial Analysis](https://artificialanalysis.ai) ve Priors ölçümleri (25 Kasım 2026). Derleyen: @AdamHolterer."
+        ] }
+      ]
+    },
+    {
+      "id": "ornekler",
+      "num": "03",
+      "nav": "Dört örnek",
+      "title": "Daha pahalı, daha düşük: Dört örnek",
+      "blocks": [
+        { "type": "prose", "paragraphs": [
+          "Oranlar genel tabloyu veriyor. Tek bir testteki eğriye bakınca durum daha net görünüyor. Her modelin bir zirvesi var. O noktadan sonra her adım hem daha pahalı hem daha zayıf."
+        ] },
+        { "type": "stack", "label": "Görev başı maliyet · Claude Fable 5.2", "options": [
+          { "key": "high", "label": "High" },
+          { "key": "max", "label": "Max" }
+        ], "base": { "label": "High", "note": "33¢" },
+          "extra": [
+            { "label": "Max farkı: +65¢", "size": 3 }
+          ],
+          "caption": { "high": "Görev başına 33¢.", "max": "Görev başına 98¢: yaklaşık 3 kat. 45 testin 10’unda skor da düştü." } },
+        { "type": "report", "label": "Göster", "note": "Tek testte skor eğrisi", "options": [
+          { "key": "skor", "label": "Skor" },
+          { "key": "maliyet", "label": "Skor + maliyet" }
+        ], "cols": ["Model · test", "Zirve → en üst mod"],
+          "rows": [
+            { "task": "Claude Fable 5.2 · GDP.pdf", "status": "low 26.8 → max 24.2", "tag": "risk", "tagLabel": "−2.6 puan", "why": "Maliyet 11¢ → 98¢. En yüksek skor en düşük modda." },
+            { "task": "GPT-6.2 Astra · FrontierCode 2.0", "status": "xh 49.0 → max 45.4", "tag": "risk", "tagLabel": "−3.6 puan", "why": "Maliyet 17¢ → 27¢ (1.6 kat)." },
+            { "task": "Gemini 4 Neon · GDP.pdf", "status": "high 33.4 → xh 28.0", "tag": "risk", "tagLabel": "−5.4 puan", "why": "Maliyet 7.8¢ → 13.4¢ (1.7 kat)." },
+            { "task": "Grok 4.7 · CritPt v2", "status": "low 62.3 → xh 51.4", "tag": "risk", "tagLabel": "−10.9 puan", "why": "Maliyet 15¢ → 39¢ (2.7 kat). Efor arttıkça kesintisiz düşüş." }
+          ],
+          "caption": { "skor": "Dört örnekte de zirve en üst modda değil.", "maliyet": "Zirveden sonraki her adım hem daha pahalı hem daha zayıf." } },
+        { "type": "prose", "paragraphs": [
+          "En sert örnek Grok 4.7: Efor arttıkça skor 62.3’ten 51.4’e iniyor. Maliyet 2.7 katına çıkıyor."
+        ] }
+      ]
+    },
+    {
+      "id": "neden",
+      "num": "04",
+      "nav": "Neden düşüyor?",
+      "title": "Daha çok düşünmek neden daha kötü?",
+      "blocks": [
+        { "type": "prose", "paragraphs": [
+          "Bu duruma aşırı düşünme (overthinking) deniyor. Model basit bir soruyu da uzun uzun düşünüyor. Doğru bulduğu cevabı yeniden sorguluyor. Bazen ilk doğru cevaptan uzaklaşıyor.",
+          "İnsanda da tanıdık bir durum. İyi bir ilk taslağı beş kez düzeltince çoğu zaman daha iyi olmuyor. Sadece daha uzun oluyor."
+        ] },
+        { "type": "flow", "label": "Düşünme modu", "options": [
+          { "key": "high", "label": "High", "who": "Bir tur" },
+          { "key": "max", "label": "Max", "who": "Tekrar tekrar" }
+        ], "steps": ["Soruyu anla", "Çözümü kur", "Kontrol et"],
+          "result": { "high": "Net cevap, makul maliyet", "max": "Daha uzun cevap, 2–6 kat maliyet, bazen daha düşük skor" },
+          "caption": "Adımlar aynı. Max’te her adım uzuyor." },
+        { "type": "prose", "paragraphs": [
+          "Bir de limit tarafı var. Abonelikle kullanıyorsan en üst mod limitini daha hızlı bitiriyor. API ile kullanıyorsan fatura büyüyor.",
+          "Bunu Claude’da kendim de gördüm. Max açıkken kısa bir metin düzeltmesi istedim. Model uzun uzun düşündü, cevap geç geldi ve istemediğim cümleleri de değiştirdi. Aynı isteği High’da verdim: Daha hızlı ve tam istediğim kadar düzeltti."
+        ] }
+      ]
+    },
+    {
+      "id": "kural",
+      "num": "05",
+      "nav": "Pratik kural",
+      "title": "Pratik kural: Varsayılan Medium veya High",
+      "end": true,
+      "blocks": [
+        { "type": "prose", "paragraphs": [
+          "Artık şöyle çalışıyorum: Günlük işlerde varsayılan **Medium veya High**. E-posta, özet, tablo, kod düzeltme, araştırma notu… Bu işlerin çoğu bu modda yeterince iyi çıkıyor.",
+          "**Max / XHigh**’ı yalnız gerçekten zor, tek seferlik bir problemde açıyorum. Açtığımda da sonucu High ile karşılaştırıyorum."
+        ] },
+        { "type": "questions", "intro": "Max’i açmadan önce kendine şu üç soruyu sor:",
+          "items": [
+            "High’da denedim ve sonuç yetmedi mi?",
+            "Bu tek seferlik bir iş mi, her gün tekrar eden bir iş değil mi?",
+            "Yanlış cevabın bedeli, 2–6 kat ek maliyetten büyük mü?"
+          ],
+          "rule": "Üçüne de “evet” diyorsan Max’i aç. Değilse Medium veya High’da kal.",
+          "tryLabel": "Şu anki işin için dene",
+          "checkHint": "“Evet” dediklerini işaretle",
+          "verdict": { "yes": "Max’i aç. Sonucu High ile karşılaştır.", "wait": "Evet dediklerin" },
+          "need": [0, 1, 2] },
+        { "type": "closing", "paragraphs": ["Daha çok düşünmek her zaman daha iyi sonuç demek değil. Doğru modu seçmek, en üst modu açmaktan daha çok işe yarıyor."],
+          "linkedin": { "label": "LinkedIn'de takip et", "href": "https://www.linkedin.com/in/umutcihanpehlivan/" } },
+        { "type": "share" }
+      ]
+    }
+  ]
+}
