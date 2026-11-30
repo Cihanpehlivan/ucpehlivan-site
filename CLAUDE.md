@@ -359,7 +359,7 @@ Not eklerken **Açık işler** listesini de güncelle: biten işi sil, yeni aç�
 
 | İş | Kimde | Not |
 |---|---|---|
-| Search Console: site haritası "Getirilemedi" | Sahibi + Claude | 2026-11-19: hâlâ "Getirilemedi" (son okuma yok), dizine ekleme kotası yine dolu. 2026-11-18: hâlâ "Getirilemedi" idi. Canlı URL testi `sitemap.xml` için başarılı (Google erişebiliyor). Kayıt silindi, 18 Kas'ta yeniden gönderildi. **Sonraki gün:** "Başarılı" ve keşfedilen sayfa sayısı 3 mü bak. Değilse sorun Google tarafında; bekle, tekrar silme. "Dizine eklenmesini iste" kotası 18 Kas'ta da doluydu: önce `/yazi/prompt-brief/`, sonra `/` ve `/blog/`. |
+| Search Console: site haritası "Getirilemedi" | Sahibi + Claude | **2026-11-30 teşhis:** Dosya sağlam (200, `application/xml`, geçerli, robots.txt'te). Google haritayı **hiç denememiş** (son okuma yok). Tarama istatistikleri: 90 günde 19 istek, amaç %100 “Yenile”, dizinde yalnız ana sayfa, host sorunsuz. Sebep: Google bu siteye düşük öncelik veriyor (yeni, dış link yok). `/sitemap.xml?v=20261130` ayrıca gönderildi (22 Kas kaydı duruyor; silme). Tek hata `/favicon.ico` 404 → `/icon-192.png`'ye 301 (`19d5cbe`). **Çözüm:** profil linkleri (aşağıdaki iş), kota açılınca dizine ekleme istekleri, Bing; sonra bekle. Search Console hesabı `/u/0`. |
 | Profillerden siteye link (LinkedIn “Web sitesi”, GitHub profil + README, YouTube kanal linkleri) | Sahibi | Google yeni siteyi linkten bulur (SEO turu 2026-11-22) |
 | Bing Webmaster Tools | Sahibi | Search Console'dan içe aktar (site haritası "Başarılı" olmadan da çalışır) |
 | Kendi alan adı kararı | Sahibi | Firebase'e bağlamak ücretsiz, alan adı ücretli |
