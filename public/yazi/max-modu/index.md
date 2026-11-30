@@ -5,11 +5,11 @@ Kaynak: https://ucpehlivan.web.app/yazi/max-modu/
 
 ![Koyu zeminde solda büyük harflerle “Araç testi: Max modunu açmayı bırak” yazısı. Sağda elinde kahve bardağı tutan bıyıklı maskot, üzerinde kırmızı çarpılı “MAX” yazan bir anahtarı parmağıyla kapatıyor.](https://ucpehlivan.web.app/yazi/max-modu/kapak.webp)
 
-**Özet:** En üst düşünme modu (Max / XHigh), bir alt moda göre 1.7 ile 6.1 kat daha pahalı. Yedi modelde, en üst modda skorun düştüğü testlerin oranı %6 ile %22 arasında. Günlük işte Medium veya High yeterli. Max’i yalnız gerçekten zor, tek seferlik bir problemde açıyorum.
+**Özet:** En üst düşünme modu (Max / XHigh), bir alt moda göre 1.7 ile 6.1 kat daha pahalı. Yedi modelde, en üst modda skorun düştüğü testlerin oranı %6 ile %22 arasında. Günlük işte Medium veya High yeterli. Max’i yalnız gerçekten zor, tek seferlik bir problemde aç.
 
 Çoğu yapay zeka aracında bir düşünme ayarı var: Low, Medium, High, bazılarında XHigh ve Max. Ayar yükseldikçe model, cevap vermeden önce daha uzun düşünüyor.
 
-Uzun süre en üst modu açık tuttum. Mantığım basitti: Daha çok düşünen model, daha iyi cevap verir. Claude’da da öyle yaptım: E-posta taslağından kod düzeltmeye kadar hemen her işte Max açıktı.
+Akla ilk gelen mantık basit: Daha çok düşünen model, daha iyi cevap verir. Bu yüzden en üst modu açık tutmak cazip görünüyor.
 
 Yeni bir test verisi bu varsayımı bozdu. En üst modda model daha pahalı çalışıyor. Birçok testte de daha düşük skor alıyor.
 
@@ -37,13 +37,11 @@ Bu duruma aşırı düşünme (overthinking) deniyor. Model basit bir soruyu da 
 
 Bir de limit tarafı var. Abonelikle kullanıyorsan en üst mod limitini daha hızlı bitiriyor. API ile kullanıyorsan fatura büyüyor.
 
-Bunu Claude’da kendim de gördüm. Max açıkken kısa bir metin düzeltmesi istedim. Model uzun uzun düşündü, cevap geç geldi ve istemediğim cümleleri de değiştirdi. Aynı isteği High’da verdim: Daha hızlı ve tam istediğim kadar düzeltti.
-
 ## Pratik kural: Varsayılan Medium veya High
 
-Artık şöyle çalışıyorum: Günlük işlerde varsayılan **Medium veya High**. E-posta, özet, tablo, kod düzeltme, araştırma notu… Bu işlerin çoğu bu modda yeterince iyi çıkıyor.
+Pratik kural basit: Günlük işlerde varsayılan **Medium veya High** olsun. E-posta, özet, tablo, kod düzeltme, araştırma notu… Bu işler için en üst moda gerek yok.
 
-**Max / XHigh**’ı yalnız gerçekten zor, tek seferlik bir problemde açıyorum. Açtığımda da sonucu High ile karşılaştırıyorum.
+**Max / XHigh**’ı yalnız gerçekten zor, tek seferlik bir problemde aç. Açtığında da sonucu High ile karşılaştır.
 
 Max’i açmadan önce kendine şu üç soruyu sor:
 

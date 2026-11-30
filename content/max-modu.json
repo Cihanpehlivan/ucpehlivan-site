@@ -6,7 +6,7 @@
     "title": "Yapay Zekada “Max” Modunu Açmayı Bırak",
     "seoTitle": "Yapay Zekada Max Modunu Açmayı Bırak",
     "kapakBaslik": "*Max* modunu açmayı bırak",
-    "description": "Max düşünme modu 2–6 kat pahalı ve birçok testte skoru düşürüyor. Günlük işte neden Medium/High kullandığımı, Max’i ne zaman açtığımı anlatıyorum.",
+    "description": "Max düşünme modu 2–6 kat pahalı ve birçok testte skoru düşürüyor. Günlük işte hangi mod yeterli, Max ne zaman açılmalı?",
     "ogImage": "/yazi/max-modu/og.png",
     "ogImageAlt": "Araç testi: Max modunu açmayı bırak.",
     "published": "2026-11-30",
@@ -17,7 +17,7 @@
     "summary": [
       "En üst düşünme modu (Max / XHigh), bir alt moda göre 1.7 ile 6.1 kat daha pahalı.",
       "Yedi modelde, en üst modda skorun düştüğü testlerin oranı %6 ile %22 arasında.",
-      "Günlük işte Medium veya High yeterli. Max’i yalnız gerçekten zor, tek seferlik bir problemde açıyorum."
+      "Günlük işte Medium veya High yeterli. Max’i yalnız gerçekten zor, tek seferlik bir problemde aç."
     ],
     "cover": {
       "src": "/yazi/max-modu/kapak.webp",
@@ -32,7 +32,7 @@
     "faq": [
       { "q": "Yapay zekada Max düşünme modu daha iyi sonuç verir mi?", "a": "Yedi modelin hepsinde en üst modda skoru düşen testler var: %6 ile %22 arası. Bu modlar 1.7 ile 6.1 kat daha pahalı. Yani daha çok ödeyip bazen daha az alıyorsun." },
       { "q": "Yapay zeka neden daha çok düşününce daha kötü sonuç veriyor?", "a": "Bu duruma aşırı düşünme (overthinking) deniyor. Model basit bir soruyu da uzun uzun düşünüyor. Doğru bulduğu cevabı yeniden sorguluyor. Bazen ilk doğru cevaptan uzaklaşıyor." },
-      { "q": "Günlük işlerde hangi düşünme modu kullanılmalı?", "a": "Günlük işlerde varsayılan Medium veya High. Max / XHigh’ı yalnız gerçekten zor, tek seferlik bir problemde açıyorum. Açtığımda da sonucu High ile karşılaştırıyorum." },
+      { "q": "Günlük işlerde hangi düşünme modu kullanılmalı?", "a": "Günlük işlerde varsayılan Medium veya High olsun. Max / XHigh’ı yalnız gerçekten zor, tek seferlik bir problemde aç. Açtığında da sonucu High ile karşılaştır." },
       { "q": "Max modunu açmadan önce hangi sorular sorulmalı?", "a": "High’da denedim ve sonuç yetmedi mi? Bu tek seferlik bir iş mi? Yanlış cevabın bedeli, 2–6 kat ek maliyetten büyük mü? Üçüne de “evet” diyorsan Max’i aç. Değilse Medium veya High’da kal." }
     ]
   },
@@ -52,13 +52,13 @@
         { "type": "summary" },
         { "type": "prose", "paragraphs": [
           "Çoğu yapay zeka aracında bir düşünme ayarı var: Low, Medium, High, bazılarında XHigh ve Max. Ayar yükseldikçe model, cevap vermeden önce daha uzun düşünüyor.",
-          "Uzun süre en üst modu açık tuttum. Mantığım basitti: Daha çok düşünen model, daha iyi cevap verir. Claude’da da öyle yaptım: E-posta taslağından kod düzeltmeye kadar hemen her işte Max açıktı.",
+          "Akla ilk gelen mantık basit: Daha çok düşünen model, daha iyi cevap verir. Bu yüzden en üst modu açık tutmak cazip görünüyor.",
           "Yeni bir test verisi bu varsayımı bozdu. En üst modda model daha pahalı çalışıyor. Birçok testte de daha düşük skor alıyor."
         ] },
         { "type": "poll", "question": "Sen genelde hangi modda çalışıyorsun?", "options": [
           { "key": "dusuk", "label": "Low veya Medium", "reply": "Günlük iş için çoğu zaman yeterli. Aşağıdaki veriler de bunu destekliyor." },
           { "key": "high", "label": "High", "reply": "Dengeli bir nokta. Aşağıdaki dört örnekte de zirve hiçbir zaman en üst modda değil." },
-          { "key": "max", "label": "Max / XHigh", "reply": "Ben de öyleydim. Aşağıdaki rakamlara bir bak." },
+          { "key": "max", "label": "Max / XHigh", "reply": "Aşağıdaki rakamlara bir bak." },
           { "key": "bilmiyorum", "label": "Hiç değiştirmedim", "reply": "Çoğu araçta varsayılan zaten Medium veya High. Bu iyi bir başlangıç." }
         ] }
       ]
@@ -143,8 +143,7 @@
           "result": { "high": "Net cevap, makul maliyet", "max": "Daha uzun cevap, 2–6 kat maliyet, bazen daha düşük skor" },
           "caption": "Adımlar aynı. Max’te her adım uzuyor." },
         { "type": "prose", "paragraphs": [
-          "Bir de limit tarafı var. Abonelikle kullanıyorsan en üst mod limitini daha hızlı bitiriyor. API ile kullanıyorsan fatura büyüyor.",
-          "Bunu Claude’da kendim de gördüm. Max açıkken kısa bir metin düzeltmesi istedim. Model uzun uzun düşündü, cevap geç geldi ve istemediğim cümleleri de değiştirdi. Aynı isteği High’da verdim: Daha hızlı ve tam istediğim kadar düzeltti."
+          "Bir de limit tarafı var. Abonelikle kullanıyorsan en üst mod limitini daha hızlı bitiriyor. API ile kullanıyorsan fatura büyüyor."
         ] }
       ]
     },
@@ -156,8 +155,8 @@
       "end": true,
       "blocks": [
         { "type": "prose", "paragraphs": [
-          "Artık şöyle çalışıyorum: Günlük işlerde varsayılan **Medium veya High**. E-posta, özet, tablo, kod düzeltme, araştırma notu… Bu işlerin çoğu bu modda yeterince iyi çıkıyor.",
-          "**Max / XHigh**’ı yalnız gerçekten zor, tek seferlik bir problemde açıyorum. Açtığımda da sonucu High ile karşılaştırıyorum."
+          "Pratik kural basit: Günlük işlerde varsayılan **Medium veya High** olsun. E-posta, özet, tablo, kod düzeltme, araştırma notu… Bu işler için en üst moda gerek yok.",
+          "**Max / XHigh**’ı yalnız gerçekten zor, tek seferlik bir problemde aç. Açtığında da sonucu High ile karşılaştır."
         ] },
         { "type": "questions", "intro": "Max’i açmadan önce kendine şu üç soruyu sor:",
           "items": [
