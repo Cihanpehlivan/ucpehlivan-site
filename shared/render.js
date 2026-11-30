@@ -43,8 +43,14 @@ export function videoCard(v) {
   return `<a class="bcard vcard" href="https://www.youtube.com/watch?v=${e(encodeURIComponent(v.id))}" target="_blank" rel="noopener"><div class="bcover has-img vcover"><img src="${e(ytThumb(v.id))}" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></div><div class="bbody"><p class="bmeta"><span class="chip">Video</span><time datetime="${e(String(v.published || '').slice(0, 10))}">${trDate(String(v.published || '').slice(0, 10))}</time></p><h3>${e(v.title)}</h3></div></a>`;
 }
 
+// Kart etiketleri: yazı türü (yoksa kategori) + interaktif sayfası olan yazıda "İnteraktif" (2026-11-30).
+const chips = (p) => {
+  const label = p.kind || String(p.category || '').trim();
+  const ix = String(p.pageUrl || '').startsWith('/yazi/');
+  return `${label ? `<span class="chip">${e(label)}</span>` : ''}${ix ? '<span class="chip chip-ix">İnteraktif</span>' : ''}`;
+};
 export function postCard(p) {
-  return `<a class="bcard" href="${e(postHref(p))}" data-cat="${e(p.category)}">${cover(p)}<div class="bbody"><p class="bmeta">${p.category ? `<span class="chip">${e(p.category)}</span>` : ''}<time datetime="${e(p.publishedAt)}">${trDate(p.publishedAt)}</time>${p.readingMinutes ? `<span>${e(p.readingMinutes)} dk okuma</span>` : ''}</p><h3>${e(p.title)}</h3><p class="ex">${e(p.excerpt)}</p></div></a>`;
+  return `<a class="bcard" href="${e(postHref(p))}" data-cat="${e(p.category)}">${cover(p)}<div class="bbody"><p class="bmeta">${chips(p)}<time datetime="${e(p.publishedAt)}">${trDate(p.publishedAt)}</time>${p.readingMinutes ? `<span>${e(p.readingMinutes)} dk okuma</span>` : ''}</p><h3>${e(p.title)}</h3><p class="ex">${e(p.excerpt)}</p></div></a>`;
 }
 
 // ---------- Bölüm düzeni (admin: Ana sayfa > Düzen)
@@ -83,7 +89,7 @@ const ILLUSTRATION = '<div class="about-ill about-maskot"><img src="/assets/bran
 // CSS/JS değişince bu sayıyı artır: tarayıcı önbelleğindeki eski dosyalar kullanılmaz.
 // /assets/** 1 yıl önbellekte (firebase.json). main.css, main.js veya app.js değişip bu sayı değişmezse
 // .github/workflows/kontrol.yml push'u hatayla durdurur.
-const ASSET_V = '25';
+const ASSET_V = '26';
 
 // Hesaplarım: çalışma masasındaki maskot (karakter sheet › Çalışma pozu, 305×261; kapalı zemin cepleri ve yer gölgesi temizlendi, koyu temada da temiz). Masaüstünde solda, listeye dönük; telefonda gizli.
 const ACC_ILLUSTRATION = '<div class="acc-ill acc-maskot" aria-hidden="true"><img src="/assets/brand/pehlivan-poz-calisma-2.webp" alt="" width="305" height="261" loading="lazy" decoding="async"></div>';

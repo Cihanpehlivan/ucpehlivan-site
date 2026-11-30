@@ -75,6 +75,7 @@ export function postSchema(categories = []) {
     { key: 'slug', title: 'Adres (slug)', type: 'slug', source: 'title', required: true, help: 'Sadece küçük harf, rakam ve tire. Yayından sonra değiştirme.' },
     t('pageUrl', 'Özel sayfa adresi', { help: 'İsteğe bağlı. Yazının interaktif bir sayfası varsa adresini yaz (örn: /yazi/prompt-muhendisligi/). Doluysa yazı kartı oraya gider; /blog/ adresi de oraya yönlenir.' }),
     sel('status', 'Durum', [['draft', 'Taslak'], ['published', 'Yayında']]),
+    sel('kind', 'Yazı türü (kartta görünür)', [['', 'Seçilmedi (kartta kategori görünür)'], ['Araç testi', 'Araç testi'], ['Sahadan not', 'Sahadan not'], ['Prompt ve şablon', 'Prompt ve şablon']]),
     t('category', 'Kategori', { suggest: categories, help: 'Elle yaz ya da listeden seç. Öneriler: Ana sayfa > Yazılar > Kategori listesi.' }),
     { key: 'publishedAt', title: 'Yayın tarihi', type: 'date' },
     { key: 'readingMinutes', title: 'Okuma süresi (dakika)', type: 'number', help: 'Boş bırakırsan kayıtta otomatik hesaplanır.' },

@@ -287,6 +287,7 @@ function atoms() {
   const e = group(sec, 'Etiket', 'küçük, tek satır · numaralar mono');
   item(e, { code: 'Kicker', node: q('home', '#yazilar .kicker') });
   item(e, { code: 'Chip/Category', node: q('home', '.bmeta .chip') });
+  try { item(e, { code: 'Chip/Interactive', node: q('home', '.bmeta .chip-ix') }); } catch { /* yayındaki ana sayfa henüz eski şablonla üretilmişse yok */ }
   item(e, { code: 'Badge/Status', node: (() => { const n = q('home', '.status'); n.style.margin = 0; return n; })() });
   item(e, { code: 'Badge/Number', variant: 'menü', node: q('yazi', '.yz-nav li:nth-child(2) .yz-num'), yz: true });
   item(e, { code: 'Badge/Number', variant: 'aktif / bölüm başı', node: (() => { const x = q('yazi', '#inanclar .yz-sh'); x.querySelector('.yz-mono').remove(); x.style.margin = 0; return x; })(), yz: true, desc: 'accent zemin · bölüm başında 16px' });
