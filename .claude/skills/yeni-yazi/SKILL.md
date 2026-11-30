@@ -68,7 +68,7 @@ Yeni bir blok tipi gerekiyorsa: önce sor; `yazi-blok.mjs` + `yazi-blok.css/js` 
 
 ## 4. Kur
 1. `sablon.json` → `content/<ad>.json`; `<ad>` yerlerini doldur. Bölüm şekli: ilk bölüm `head: true`, diğerleri `title`, son bölüm `end: true`; `id` tekil, `num` 01, 02…
-2. `meta.summary` 3 madde; `meta.faq` = bölüm sorusu + yazıda **görünen** cümleler (uydurma cevap yok).
+2. Sahibinin ağzından deneyim/anekdot **uydurma** (“örnekleri sen doldur” dese bile): ya gerçek bilgiyi sor ya da cümleyi genel/öneri diline çevir. `meta.summary` 3 madde; `meta.faq` = bölüm sorusu + yazıda **görünen** cümleler (uydurma cevap yok).
 3. `published`/`updated` = bugün; `readingMinutes` ≈ kelime / 200.
 4. `firebase.json` › `redirects`: `{ "source": "/blog/<slug>{,/,/index.html}", "destination": "/yazi/<ad>/", "type": 301 }` (slug = admin'deki slug; genelde `<ad>`).
 5. `node scripts/build-yazi-blok.mjs` → `public/yazi/<ad>/index.html` + `index.md`. "UYARI: yer tutucu" çıkarsa bitmemiştir.
@@ -94,9 +94,9 @@ Yeni bir blok tipi gerekiyorsa: önce sor; `yazi-blok.mjs` + `yazi-blok.css/js` 
 Yerel önizleme: `.claude/launch.json` sunucusu veya `PORT=5077 node scripts/dev-server.mjs` → `/yazi/<ad>/`.
 
 ## 7. Önizleme → **ONAY 2 / ONAY 3**
-- Commit (mesaj Türkçe) → push. Windows'ta push: `git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main`.
-- `gh run list -w kontrol.yml -L 1` yeşil olmalı.
-- `gh workflow run yayinla.yml -R Cihanpehlivan/ucpehlivan-site -f hedef=onizleme` → `https://ucpehlivan--onizleme-qg07p53h.web.app/yazi/<ad>/` kontrol.
+- **main'e push = otomatik canlı.** Önizleme için önce dal: `git checkout -b yazi/<ad>` → commit (mesaj Türkçe) → `git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -u origin yazi/<ad>`.
+- `gh workflow run yayinla.yml -R Cihanpehlivan/ucpehlivan-site --ref yazi/<ad> -f hedef=onizleme` → `https://ucpehlivan--onizleme-qg07p53h.web.app/yazi/<ad>/` kontrol.
+- ONAY 3 sonrası: `git checkout main && git merge --ff-only yazi/<ad>` → push → `gh run list -w kontrol.yml -L 1` ve ardından `yayinla.yml` (workflow_run) yeşil.
 
 ## 8. Admin kaydı (Claude in Chrome, sahibinin oturumu)
 Admin › Yazılar › yeni: başlık, slug, **Özel sayfa adresi** `/yazi/<ad>/`, kategori (mevcutla **birebir**; filtre birebir karşılaştırır), özet/açıklama, kapak görseli (medya olarak yükle), **Yayında**. Alanları `form_input` ile doldur (`ctrl+a` çalışmıyor). Kaydet = canlı veride hemen görünür; önce sor.

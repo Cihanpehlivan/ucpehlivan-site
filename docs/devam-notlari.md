@@ -2,6 +2,11 @@
 
 CLAUDE.md §11'de yalnız son 3 not durur. Daha eski notlar buraya, **en üste** taşınır (yeniden eskiye). Güncel açık işler CLAUDE.md §11 › "Açık işler" listesindedir; buradaki "Açık kalan" satırları o günün durumudur.
 
+### 2026-11-26 — Videolar bölümünde Shorts gösterilmiyor (Windows, Git + Node)
+- **Yapılan:** Yeni Short (BSacQCV4DpI) canlı `videos.json`'a girmişti. `scripts/youtube.mjs` artık önce `UULF…` (yalnız normal videolar) RSS'ini okur. Okunamazsa `UU…`/kanal RSS'i okunur ve `UUSH…` (Shorts) listesindekiler + başlık/açıklamasında `#shorts` geçenler elenir; yedek `videos.json` da `#shorts` ile süzülür. İki yol yerelde denendi: yalnız HNUQM67acj8 kalıyor. (`/shorts/<id>` yönlendirme kontrolü bu ortamda her videoya 303 verdiği için kullanılmadı.)
+- **Karar:** Sitede Shorts yok; yalnız normal videolar (sahibinin isteği).
+- **Açık kalan:** Push sonrası bir sonraki yayında canlı `videos.json` düzelir.
+- **Sonraki adım:** Canlıda Videolar bölümünde Short olmadığına bak.
 ### 2026-11-26 — Pasif yazıya “yazılımı değil işi sat” vurgusu (Windows, Git + Node)
 - **Yapılan:** `content/arac-degil-sonuc.json`: 01, 04, 05, 06, 07. bölümlere vurgu (yazılım ucuzladı, değer ortaya çıkan işte; yazılım değil hizmet satmak önem kazanıyor; 06’da büyük cümle “Yazılımı kendiniz kullanın. Ortaya çıkan nihai işi satın.”). Özet son cümlesi, meta açıklama (150), FAQ (1., 4. eşitlendi + yeni soru), soru kuralı/sonucu, kapanış soru yerine cümle (“Araçlar değişecek, modeller büyüyecek…”), buton “LinkedIn’de takip et”, `updated` 2026-11-26. `build-yazi-blok.mjs` ile `index.html` + `index.md` üretildi, yerelde kontrol edildi.
 - **Karar:** Hizmet vurgusu genel gözlem/okura tavsiye olarak yazılır; sahibinin hizmet sattığı izlenimi verilmez (§2).
