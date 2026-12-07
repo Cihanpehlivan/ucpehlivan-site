@@ -1,17 +1,19 @@
 # Antigravity’de Gemini 4 Neon: Nasıl Kullanılır, Neden Bu Kadar Sevildi?
 
-Umut Cihan Pehlivan · 7 Aralık 2026 · 4 dk okuma  
+Umut Cihan Pehlivan · 7 Aralık 2026 · 5 dk okuma  
 Kaynak: https://ucpehlivan.web.app/yazi/antigravity-neon/
 
 ![Koyu lacivert zeminde solda “Araç testi” etiketi ve büyük harflerle “Antigravity’de Neon dönemi” yazısı; “Neon” kelimesi mavi. Sağda elinde kahve bardağı tutan bıyıklı maskot, eliyle yazıyı gösteriyor.](https://ucpehlivan.web.app/yazi/antigravity-neon/kapak.webp)
 
-**Özet:** Gemini 4 Neon, Antigravity’de derin Carbon ile hızlı Hydrogen arasında duran model. Ücretli planlarda yeni sohbetlerin varsayılanı. Sevilmesinin üç sebebi var: Carbon kadar güçlü sonuç, daha düşük görev maliyeti ve Hydrogen ile ekip olarak çalışabilmesi (Orchestrator). Pratik kural: Günlük işte Orchestrator (Neon + Hydrogen), her adımı derin düşünmek gereken işte tek başına Neon, küçük işte Hydrogen.
+**Özet:** Kodlama ajanlarında uzun süre geride görünen Google, Gemini 4 Neon ile atak yaptı. Neon, Antigravity’de ücretli planların varsayılan modeli. Neon, Claude Opus 5.5 seviyesinde: Artificial Analysis zeka endeksinde 62’ye 59 önde, görev başına maliyeti ise yaklaşık üçte bir daha düşük. Asıl çekici yanı paket: Google AI Pro üyeliğiyle Neon; Antigravity, Gemini uygulaması, 5 TB depolama ve Gemini Notebook gibi birçok ürünle birlikte geliyor.
 
-Google Antigravity, yapay zeka ajanlarıyla kod yazmak için kurulmuş bir çalışma ortamı. Uygulama, komut satırı (CLI) ve editör eklentisi olarak çalışıyor. İşi sen tarif ediyorsun, ajan planlıyor, kodu yazıyor ve test ediyor.
+Kodlama ajanları dendiğinde uzun süre akla ilk gelen isimler Claude ve GPT oldu. Google’ın modelleri güçlüydü ama bu alanda bir adım geride görünüyordu.
 
-18 Kasım 2026’da Antigravity’ye yeni bir model geldi: **Gemini 4 Neon**. Birkaç gün içinde ücretli planlarda yeni sohbetlerin varsayılan modeli oldu. Geliştirici forumlarında ve sosyal medyada da en çok konuşulan model hâline geldi.
+18 Kasım 2026’da bu tablo değişti. Google, kendi ajan tabanlı geliştirme ortamı **Antigravity**’ye **Gemini 4 Neon**’u ekledi. Birkaç gün içinde Neon ücretli planlarda yeni sohbetlerin varsayılan modeli oldu. Geliştirici forumlarında ve sosyal medyada da en çok konuşulan model hâline geldi.
 
-Bu yazıda üç soruya cevap var: Neon nerede duruyor, neden bu kadar sevildi ve Antigravity’de nasıl kullanılır?
+Antigravity, yapay zeka ajanlarıyla kod yazmak için kurulmuş bir çalışma ortamı. Uygulama, komut satırı (CLI) ve editör eklentisi olarak çalışıyor. İşi sen tarif ediyorsun, ajan planlıyor, kodu yazıyor ve test ediyor.
+
+Bu yazıda üç soruya cevap var: Google nasıl atak yaptı, Neon neden bu kadar sevildi ve Antigravity’de nasıl kullanılır?
 
 ## Neon, model ailesinin neresinde duruyor?
 
@@ -21,15 +23,23 @@ Aşağıdaki tablo, Antigravity’deki seçenekleri iş türüne ve plana göre 
 
 Neon’un bağlam penceresi Antigravity’de 512 bin token’a kadar çıkıyor. Bu, orta büyüklükte bir projenin önemli dosyalarını aynı anda görebilmesi demek.
 
-## Neden bu kadar sevildi? Üç sebep
+## Google’ın atağı: Neon neden bu kadar sevildi?
 
-**1. Daha ucuz, ama daha zayıf değil.** Google’a göre Neon, varsayılan High seviyesinde Carbon’dan görev başına yaklaşık %32 daha ucuz çalışıyor. Bağımsız ölçüm sitesi Artificial Analysis’in genel zeka endeksinde ise Neon 61 puanla Carbon’un (60) önünde. Ajanla kodlama endeksinde de ilk sırada.
+**1. Opus 5.5 seviyesinde bir model.** Neon’u gündeme taşıyan ilk şey sonuçları oldu. Bağımsız ölçüm sitesi Artificial Analysis’in zeka endeksinde Neon, en yüksek düşünme seviyesinde **62** puan alıyor. Claude Opus 5.5 ise en yüksek seviyesinde **59**’da kalıyor.
 
-Normalde daha ucuz model, daha zayıf model demek. Neon’da bu denge ilk kez geliştiricinin lehine döndü. Sevilmesinin ana sebebi bu.
+Aynı düşünme seviyesinde karşılaştırınca fark daha da açılıyor. Aşağıdaki tabloda iki modeli yan yana görebilirsin.
 
-**2. Tek başına değil, ekip olarak çalışıyor.** Neon, Orchestrator modunda planlayıcı oluyor. Planı ve zor kararları Neon veriyor, rutin işleri hızlı ve ucuz Hydrogen yapıyor. Sonraki bölümde bunu ayrıntılı anlattım.
+Google’ın kendi modelleri arasında da durum benzer. Google’a göre Neon, varsayılan High seviyesinde Carbon’dan görev başına yaklaşık %32 daha ucuz çalışıyor.
 
-**3. Seçmek için ayar gerekmiyor.** Planın Neon’u içeriyorsa yeni sohbetler zaten Neon ile başlıyor. Hiçbir şeyi değiştirmeden en dengeli modelle çalışıyorsun. Bir aracın yaygınlaşmasında bu küçük detay sanıldığından büyük rol oynuyor.
+**2. Pro üyeliğiyle bir paket olarak geliyor.** Neon’u bu kadar yaygınlaştıran asıl şey bu. Neon için ayrı bir kodlama aboneliği gerekmiyor. Google AI Pro üyeliği Neon’u birçok başka ürünle birlikte veriyor:
+
+Bu yüzden Neon’a geçiş çoğu kişi için yeni bir karar değildi. Zaten ödedikleri üyeliğin içinde, Opus 5.5 seviyesinde bir kodlama modeli bir gün kendiliğinden belirdi.
+
+**3. Tek başına değil, ekip olarak çalışıyor.** Neon, Orchestrator modunda planlayıcı oluyor. Planı ve zor kararları Neon veriyor, rutin işleri hızlı ve ucuz Hydrogen yapıyor. Sonraki bölümde bunu ayrıntılı anlattım.
+
+Üstüne bir de kolaylık var: Planın Neon’u içeriyorsa yeni sohbetler zaten Neon ile başlıyor. Hiçbir ayar değiştirmeden en dengeli modelle çalışıyorsun.
+
+Kaynak: [Artificial Analysis · Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon), [Neon ve Opus 5.5 karşılaştırması](https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-claude-opus-5-5) (zeka endeksi v5.0.2) ve [Google AI planları](https://one.google.com/about/google-ai-plans/).
 
 ## Orchestrator: Neon planlıyor, Hydrogen uyguluyor
 
@@ -63,4 +73,4 @@ Hangi modla başlayacağına karar vermek için üç soru:
 
 ---
 
-Neon’u bu kadar popüler yapan şey tek bir benchmark değil. Güçlü, ucuz ve varsayılan olması bir araya geldi. En iyi sonucu da en büyük modeli seçmek değil, işe uygun ekibi kurmak veriyor.
+Google bu alanda bir süre geride kaldı ama Neon ile güçlü bir atak yaptı: Opus 5.5 seviyesinde bir model, daha düşük maliyet ve zaten kullandığın bir üyeliğin içinde. Neon’u bu kadar popüler yapan da bu üçünün bir araya gelmesi. En iyi sonucu ise en büyük modeli seçmek değil, işe uygun ekibi kurmak veriyor.

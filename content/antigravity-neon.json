@@ -1,23 +1,23 @@
 {
   "format": "blok",
-  "_not": "Blok biçimli interaktif yazı. Üretim: scripts/build-yazi-blok.mjs. Konu (sahibi, 2026-12-07): Google Antigravity'de Gemini 4 Neon nasıl kullanılır, neden bu kadar sevildi. Rakamlar ve özellikler Google'ın kendi kaynaklarından (Antigravity blogu 18 Kasım 2026, Antigravity dokümanı 'Choose a model'); kaynak adı + link yazıda. Üçüncü taraf kota testleri ve doğrulanmamış 30 Kasım değişiklikleri bilinçli olarak alınmadı. Sahibinin ağzından deneyim yazılmadı (öneri/rehber dili).",
+  "_not": "Blok biçimli interaktif yazı. Üretim: scripts/build-yazi-blok.mjs. Konu (sahibi, 2026-12-07): Google Antigravity'de Gemini 4 Neon nasıl kullanılır, neden bu kadar sevildi. Rakamlar ve özellikler Google'ın kendi kaynaklarından (Antigravity blogu 18 Kasım 2026, Antigravity dokümanı 'Choose a model'); kaynak adı + link yazıda. Üçüncü taraf kota testleri ve doğrulanmamış 30 Kasım değişiklikleri bilinçli olarak alınmadı. Sahibinin ağzından deneyim yazılmadı (öneri/rehber dili). Revizyon (sahibi, 2026-12-07): Neon’u öven ton, “Google geride kalmıştı, atak yaptı” anlatısı, Pro üyeliğindeki yan ürünler, Opus 5.5 karşılaştırması. Rakamlar Artificial Analysis model sayfalarından (Intelligence Index v5.0.2) ve Google AI planları sayfasından, linkli.",
   "meta": {
     "path": "/yazi/antigravity-neon/",
     "title": "Antigravity’de Gemini 4 Neon: Nasıl Kullanılır, Neden Bu Kadar Sevildi?",
     "seoTitle": "Antigravity’de Gemini 4 Neon Rehberi",
     "kapakBaslik": "Antigravity’de *Neon* dönemi",
-    "description": "Gemini 4 Neon, Antigravity’de varsayılan model oldu. Neon’u seçmek, düşünme seviyesini ayarlamak ve Orchestrator ile kullanmak için kısa rehber.",
+    "description": "Google, Gemini 4 Neon ile atak yaptı: Opus 5.5 seviyesinde, daha ucuz ve Pro üyeliğiyle geliyor. Antigravity’de Neon’u kullanmak için kısa rehber.",
     "ogImage": "/yazi/antigravity-neon/og.png",
     "ogImageAlt": "Araç testi: Antigravity’de Neon dönemi.",
     "published": "2026-12-07",
     "updated": "2026-12-07",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "kicker": "Araç testi",
     "summaryLabel": "Özet",
     "summary": [
-      "Gemini 4 Neon, Antigravity’de derin Carbon ile hızlı Hydrogen arasında duran model. Ücretli planlarda yeni sohbetlerin varsayılanı.",
-      "Sevilmesinin üç sebebi var: Carbon kadar güçlü sonuç, daha düşük görev maliyeti ve Hydrogen ile ekip olarak çalışabilmesi (Orchestrator).",
-      "Pratik kural: Günlük işte Orchestrator (Neon + Hydrogen), her adımı derin düşünmek gereken işte tek başına Neon, küçük işte Hydrogen."
+      "Kodlama ajanlarında uzun süre geride görünen Google, Gemini 4 Neon ile atak yaptı. Neon, Antigravity’de ücretli planların varsayılan modeli.",
+      "Neon, Claude Opus 5.5 seviyesinde: Artificial Analysis zeka endeksinde 62’ye 59 önde, görev başına maliyeti ise yaklaşık üçte bir daha düşük.",
+      "Asıl çekici yanı paket: Google AI Pro üyeliğiyle Neon; Antigravity, Gemini uygulaması, 5 TB depolama ve Gemini Notebook gibi birçok ürünle birlikte geliyor."
     ],
     "cover": {
       "src": "/yazi/antigravity-neon/kapak.webp",
@@ -45,16 +45,20 @@
         "a": "Neon, Google’ın Antigravity’ye 18 Kasım 2026’da eklediği model. Google onu iki model arasına koyuyor: en derin ve uzun işler için Carbon, hızlı günlük işler için Hydrogen. Neon ikisinin ortasında: zorlu ama günlük kodlama işleri için."
       },
       {
+        "q": "Gemini 4 Neon, Claude Opus 5.5 seviyesinde mi?",
+        "a": "Bağımsız ölçüm sitesi Artificial Analysis’in zeka endeksinde Neon, en yüksek düşünme seviyesinde 62 puan alıyor. Claude Opus 5.5 ise en yüksek seviyesinde 59’da kalıyor. Neon bu sonucu yaklaşık üçte bir daha düşük görev maliyetiyle veriyor."
+      },
+      {
         "q": "Antigravity’de Neon neden bu kadar sevildi?",
-        "a": "Üç sebep öne çıkıyor: Carbon kadar güçlü sonuç, daha düşük görev maliyeti ve Hydrogen ile ekip olarak çalışabilmesi (Orchestrator)."
+        "a": "Google bu alanda bir süre geride kaldı ama Neon ile güçlü bir atak yaptı: Opus 5.5 seviyesinde bir model, daha düşük maliyet ve zaten kullandığın bir üyeliğin içinde."
+      },
+      {
+        "q": "Google AI Pro üyeliğinde Neon dışında neler var?",
+        "a": "Neon için ayrı bir kodlama aboneliği gerekmiyor. Google AI Pro üyeliği Neon’u Gemini uygulaması, Google AI Studio ve Colab, Gemini Notebook, Flow, Gmail ve Dokümanlar’da Gemini, 5 TB depolama ve YouTube Premium Lite ile birlikte veriyor."
       },
       {
         "q": "Antigravity’de Neon nasıl seçilir?",
         "a": "Sohbet kutusunun altındaki model seçiciyi aç. Listeden Gemini 4 Neon’u seç. Planın Neon’u içeriyorsa model listenin en üstünde durur."
-      },
-      {
-        "q": "Neon ücretsiz planda var mı?",
-        "a": "Hayır. Neon; ücretli Google AI Pro, Google AI Ultra ve Gemini Enterprise planlarında var. Ücretsiz ve Google AI Plus planlarında yok. Hydrogen ise ücretsiz plan dahil her planda var."
       },
       {
         "q": "Neon’da hangi düşünme seviyesi kullanılmalı?",
@@ -72,7 +76,7 @@
     {
       "id": "giris",
       "num": "01",
-      "nav": "Neon neden gündemde?",
+      "nav": "Google’ın atağı",
       "head": true,
       "blocks": [
         {
@@ -81,9 +85,10 @@
         {
           "type": "prose",
           "paragraphs": [
-            "Google Antigravity, yapay zeka ajanlarıyla kod yazmak için kurulmuş bir çalışma ortamı. Uygulama, komut satırı (CLI) ve editör eklentisi olarak çalışıyor. İşi sen tarif ediyorsun, ajan planlıyor, kodu yazıyor ve test ediyor.",
-            "18 Kasım 2026’da Antigravity’ye yeni bir model geldi: **Gemini 4 Neon**. Birkaç gün içinde ücretli planlarda yeni sohbetlerin varsayılan modeli oldu. Geliştirici forumlarında ve sosyal medyada da en çok konuşulan model hâline geldi.",
-            "Bu yazıda üç soruya cevap var: Neon nerede duruyor, neden bu kadar sevildi ve Antigravity’de nasıl kullanılır?"
+            "Kodlama ajanları dendiğinde uzun süre akla ilk gelen isimler Claude ve GPT oldu. Google’ın modelleri güçlüydü ama bu alanda bir adım geride görünüyordu.",
+            "18 Kasım 2026’da bu tablo değişti. Google, kendi ajan tabanlı geliştirme ortamı **Antigravity**’ye **Gemini 4 Neon**’u ekledi. Birkaç gün içinde Neon ücretli planlarda yeni sohbetlerin varsayılan modeli oldu. Geliştirici forumlarında ve sosyal medyada da en çok konuşulan model hâline geldi.",
+            "Antigravity, yapay zeka ajanlarıyla kod yazmak için kurulmuş bir çalışma ortamı. Uygulama, komut satırı (CLI) ve editör eklentisi olarak çalışıyor. İşi sen tarif ediyorsun, ajan planlıyor, kodu yazıyor ve test ediyor.",
+            "Bu yazıda üç soruya cevap var: Google nasıl atak yaptı, Neon neden bu kadar sevildi ve Antigravity’de nasıl kullanılır?"
           ]
         },
         {
@@ -93,7 +98,7 @@
             {
               "key": "hayir",
               "label": "Henüz denemedim",
-              "reply": "04. bölümdeki adımlarla on dakikada başlayabilirsin. Ücretsiz planda Neon yok ama Hydrogen var."
+              "reply": "05. bölümdeki adımlarla on dakikada başlayabilirsin. Ücretsiz planda Neon yok ama Hydrogen var."
             },
             {
               "key": "hydrogen",
@@ -150,7 +155,7 @@
             },
             {
               "task": "Gemini 4 Neon",
-              "status": "Zorlu günlük kodlama: hata ayıklama, refactor, repo çapında değişiklik",
+              "status": "Zorlu günlük kodlama: hata ayıklama, refactor, repo çapında değişiklik. Opus 5.5 seviyesinde.",
               "tag": "onemli",
               "tagLabel": "Varsayılan",
               "why": "Pro, Ultra, Enterprise. Ücretsiz ve Plus’ta yok."
@@ -187,48 +192,184 @@
       "id": "neden",
       "num": "03",
       "nav": "Neden sevildi?",
-      "title": "Neden bu kadar sevildi? Üç sebep",
+      "title": "Google’ın atağı: Neon neden bu kadar sevildi?",
       "blocks": [
         {
           "type": "prose",
           "paragraphs": [
-            "**1. Daha ucuz, ama daha zayıf değil.** Google’a göre Neon, varsayılan High seviyesinde Carbon’dan görev başına yaklaşık %32 daha ucuz çalışıyor. Bağımsız ölçüm sitesi Artificial Analysis’in genel zeka endeksinde ise Neon 61 puanla Carbon’un (60) önünde. Ajanla kodlama endeksinde de ilk sırada.",
-            "Normalde daha ucuz model, daha zayıf model demek. Neon’da bu denge ilk kez geliştiricinin lehine döndü. Sevilmesinin ana sebebi bu."
+            "**1. Opus 5.5 seviyesinde bir model.** Neon’u gündeme taşıyan ilk şey sonuçları oldu. Bağımsız ölçüm sitesi Artificial Analysis’in zeka endeksinde Neon, en yüksek düşünme seviyesinde **62** puan alıyor. Claude Opus 5.5 ise en yüksek seviyesinde **59**’da kalıyor.",
+            "Aynı düşünme seviyesinde karşılaştırınca fark daha da açılıyor. Aşağıdaki tabloda iki modeli yan yana görebilirsin."
           ]
         },
         {
+          "type": "report",
+          "label": "Göster",
+          "note": "Gemini 4 Neon ve Claude Opus 5.5",
+          "options": [
+            {
+              "key": "skor",
+              "label": "Skor"
+            },
+            {
+              "key": "maliyet",
+              "label": "Skor + maliyet"
+            }
+          ],
+          "cols": [
+            "Ölçüm",
+            "Neon · Opus 5.5"
+          ],
+          "rows": [
+            {
+              "task": "Zeka endeksi, en üst seviye",
+              "status": "62 · 59",
+              "tag": "onemli",
+              "tagLabel": "Neon önde",
+              "why": "Görev başı maliyet: 6,44 $ · 10,04 $"
+            },
+            {
+              "task": "Zeka endeksi, High seviyesi",
+              "status": "60 · 52",
+              "tag": "onemli",
+              "tagLabel": "Neon önde",
+              "why": "Aynı seviyede 8 puan fark."
+            },
+            {
+              "task": "Terminal-Bench 4.1 (ajanla terminal işleri)",
+              "status": "%65,2 · %59,1",
+              "tag": "onemli",
+              "tagLabel": "Neon önde",
+              "why": "En üst seviyeler karşılaştırıldı."
+            },
+            {
+              "task": "FrontierCode-AA 2.0 (zor kodlama)",
+              "status": "%44,4 · %46,9",
+              "tag": "",
+              "tagLabel": "",
+              "why": ""
+            }
+          ],
+          "caption": {
+            "skor": "Neon, Opus 5.5 ile aynı ligde. Çoğu ölçümde önde, zor kodlama testinde Opus küçük farkla önde.",
+            "maliyet": "Neon bu sonucu **yaklaşık üçte bir daha düşük** görev maliyetiyle veriyor."
+          }
+        },
+        {
           "type": "stack",
-          "label": "Görev başı maliyet · High seviyesi",
+          "label": "Görev başı maliyet · en üst seviye",
           "options": [
             {
               "key": "neon",
               "label": "Neon"
             },
             {
-              "key": "carbon",
-              "label": "Carbon"
+              "key": "opus",
+              "label": "Opus 5.5"
             }
           ],
           "base": {
             "label": "Neon",
-            "note": "≈ %68"
+            "note": "6,44 $"
           },
           "extra": [
             {
-              "label": "Carbon farkı: ≈ +%32",
+              "label": "Opus 5.5 farkı: +3,60 $",
               "size": 1
             }
           ],
           "caption": {
-            "neon": "Neon, Carbon’un görev maliyetinin yaklaşık üçte ikisiyle çalışıyor.",
-            "carbon": "Carbon’un fazladan maliyeti, günlük işlerde çoğu zaman karşılığını vermiyor."
+            "neon": "Neon, görev başına 6,44 dolar.",
+            "opus": "Opus 5.5, görev başına 10,04 dolar: yaklaşık 1,6 kat."
           }
         },
         {
           "type": "prose",
           "paragraphs": [
-            "**2. Tek başına değil, ekip olarak çalışıyor.** Neon, Orchestrator modunda planlayıcı oluyor. Planı ve zor kararları Neon veriyor, rutin işleri hızlı ve ucuz Hydrogen yapıyor. Sonraki bölümde bunu ayrıntılı anlattım.",
-            "**3. Seçmek için ayar gerekmiyor.** Planın Neon’u içeriyorsa yeni sohbetler zaten Neon ile başlıyor. Hiçbir şeyi değiştirmeden en dengeli modelle çalışıyorsun. Bir aracın yaygınlaşmasında bu küçük detay sanıldığından büyük rol oynuyor."
+            "Google’ın kendi modelleri arasında da durum benzer. Google’a göre Neon, varsayılan High seviyesinde Carbon’dan görev başına yaklaşık %32 daha ucuz çalışıyor.",
+            "**2. Pro üyeliğiyle bir paket olarak geliyor.** Neon’u bu kadar yaygınlaştıran asıl şey bu. Neon için ayrı bir kodlama aboneliği gerekmiyor. Google AI Pro üyeliği Neon’u birçok başka ürünle birlikte veriyor:"
+          ]
+        },
+        {
+          "type": "report",
+          "label": "Göster",
+          "note": "Google AI Pro üyeliğinde neler var?",
+          "options": [
+            {
+              "key": "kod",
+              "label": "Kod ve yapay zeka"
+            },
+            {
+              "key": "hepsi",
+              "label": "Tüm paket"
+            }
+          ],
+          "cols": [
+            "Ürün",
+            "Pro’da ne geliyor"
+          ],
+          "rows": [
+            {
+              "task": "Antigravity",
+              "status": "Neon, Carbon ve Hydrogen; daha yüksek haftalık limit",
+              "tag": "onemli",
+              "tagLabel": "Kodlama",
+              "why": "Ücretli üçüncü taraf modeller de var."
+            },
+            {
+              "task": "Gemini uygulaması",
+              "status": "Neon, genişletilmiş Deep Research",
+              "tag": "",
+              "tagLabel": "",
+              "why": ""
+            },
+            {
+              "task": "Google AI Studio ve Colab",
+              "status": "Neon için genişletilmiş limit, ayda 200 Colab işlem birimi",
+              "tag": "",
+              "tagLabel": "",
+              "why": ""
+            },
+            {
+              "task": "Gemini Notebook",
+              "status": "Daha fazla not defteri ve sesli özet",
+              "tag": "",
+              "tagLabel": "",
+              "why": ""
+            },
+            {
+              "task": "Flow",
+              "status": "Video üretimi, ayda 1.000 kredi",
+              "tag": "",
+              "tagLabel": "",
+              "why": ""
+            },
+            {
+              "task": "Gmail, Dokümanlar, Vids",
+              "status": "İçinde Gemini",
+              "tag": "",
+              "tagLabel": "",
+              "why": ""
+            },
+            {
+              "task": "Depolama ve ekler",
+              "status": "5 TB (Drive, Gmail, Fotoğraflar), YouTube Premium Lite",
+              "tag": "onemli",
+              "tagLabel": "Bonus",
+              "why": "Kodlamayla ilgisi yok ama üyeliği değerli kılıyor."
+            }
+          ],
+          "caption": {
+            "kod": "Tek üyelikle kod yazan ajan, araştırma asistanı ve not defteri bir arada.",
+            "hepsi": "Birçok kişi Pro’yu zaten depolama veya Gemini için alıyordu. Neon bu kişilere **ek ücret olmadan** geldi."
+          }
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Bu yüzden Neon’a geçiş çoğu kişi için yeni bir karar değildi. Zaten ödedikleri üyeliğin içinde, Opus 5.5 seviyesinde bir kodlama modeli bir gün kendiliğinden belirdi.",
+            "**3. Tek başına değil, ekip olarak çalışıyor.** Neon, Orchestrator modunda planlayıcı oluyor. Planı ve zor kararları Neon veriyor, rutin işleri hızlı ve ucuz Hydrogen yapıyor. Sonraki bölümde bunu ayrıntılı anlattım.",
+            "Üstüne bir de kolaylık var: Planın Neon’u içeriyorsa yeni sohbetler zaten Neon ile başlıyor. Hiçbir ayar değiştirmeden en dengeli modelle çalışıyorsun.",
+            "Kaynak: [Artificial Analysis · Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon), [Neon ve Opus 5.5 karşılaştırması](https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-claude-opus-5-5) (zeka endeksi v5.0.2) ve [Google AI planları](https://one.google.com/about/google-ai-plans/)."
           ]
         }
       ]
@@ -322,7 +463,7 @@
         {
           "type": "closing",
           "paragraphs": [
-            "Neon’u bu kadar popüler yapan şey tek bir benchmark değil. Güçlü, ucuz ve varsayılan olması bir araya geldi. En iyi sonucu da en büyük modeli seçmek değil, işe uygun ekibi kurmak veriyor."
+            "Google bu alanda bir süre geride kaldı ama Neon ile güçlü bir atak yaptı: Opus 5.5 seviyesinde bir model, daha düşük maliyet ve zaten kullandığın bir üyeliğin içinde. Neon’u bu kadar popüler yapan da bu üçünün bir araya gelmesi. En iyi sonucu ise en büyük modeli seçmek değil, işe uygun ekibi kurmak veriyor."
           ],
           "linkedin": {
             "label": "LinkedIn'de takip et",
