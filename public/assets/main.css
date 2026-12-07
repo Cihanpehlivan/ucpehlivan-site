@@ -502,3 +502,11 @@ section.block::before{content:"";position:absolute;top:0;left:max(32px,calc((100
 .vplay svg{width:28px;height:28px;margin-left:3px}
 .vcard:hover .vplay,.vcard:focus-visible .vplay{transform:scale(1.08)}
 @media (prefers-reduced-motion:reduce){.vplay{transition:none}}
+/* Çerez bandı (main.js › cerezBant). İki buton eşit ağırlıkta; seçim yapılana kadar Analytics yüklenmez. */
+.cerez{position:fixed;z-index:65;left:20px;bottom:20px;max-width:420px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 12px 32px rgba(0,0,0,.14);font:400 15px/1.5 var(--body)}
+.cerez p{margin:0 0 14px}
+.cerez-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.cerez-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cerez-link:hover{color:var(--ink)}
+@media (max-width:640px){.cerez{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:none}.cerez-btns .btn{flex:1;justify-content:center}}
+@media (prefers-reduced-motion:no-preference){.cerez{animation:cerez-in .35s ease-out}@keyframes cerez-in{from{opacity:0;transform:translateY(12px)}}}

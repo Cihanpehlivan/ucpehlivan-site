@@ -89,7 +89,7 @@ const ILLUSTRATION = '<div class="about-ill about-maskot"><img src="/assets/bran
 // CSS/JS değişince bu sayıyı artır: tarayıcı önbelleğindeki eski dosyalar kullanılmaz.
 // /assets/** 1 yıl önbellekte (firebase.json). main.css, main.js veya app.js değişip bu sayı değişmezse
 // .github/workflows/kontrol.yml push'u hatayla durdurur.
-const ASSET_V = '26';
+const ASSET_V = '27';
 
 // Hesaplarım: çalışma masasındaki maskot (karakter sheet › Çalışma pozu, 305×261; kapalı zemin cepleri ve yer gölgesi temizlendi, koyu temada da temiz). Masaüstünde solda, listeye dönük; telefonda gizli.
 const ACC_ILLUSTRATION = '<div class="acc-ill acc-maskot" aria-hidden="true"><img src="/assets/brand/pehlivan-poz-calisma-2.webp" alt="" width="305" height="261" loading="lazy" decoding="async"></div>';
@@ -189,7 +189,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="stylesheet" href="/assets/brand/pehlivan-tokens.css?v=${ASSET_V}">
 <link rel="stylesheet" href="/assets/main.css?v=${ASSET_V}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
-${s.gaId ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${e(s.gaId)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${e(s.gaId)}');</script>` : ''}
+${s.gaId ? `<script>/* Analytics yalnız çerez izni verilince yüklenir (main.js › çerez bandı). */(function(id){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};window.ucpGa=function(){if(window.ucpGaOn)return;window.ucpGaOn=1;var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(g);gtag('js',new Date());gtag('config',id);};try{if(localStorage.getItem('ucp-cerez')==='evet')window.ucpGa();}catch(x){}})(${JSON.stringify(String(s.gaId)).replace(/</g, '\\u003c')});</script>` : ''}
 </head>
 <body>
 <div class="guides" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i></div></div>
@@ -214,7 +214,7 @@ ${body}
       ${accs.length ? `<div><h4>Hesaplar</h4>${accs.map((a) => `<a href="${e(a.url)}"${tgt(a.url)}>${e(a.name)}</a>`).join('')}</div>` : ''}
       ${s.location ? `<div><h4>Konum</h4><span>${e(s.location)}</span></div>` : ''}
     </div>
-    <div class="copy"><span>© <span id="yr">${new Date().getFullYear()}</span> ${e(s.name)}</span><span>${e(s.footerNote)}</span></div>
+    <div class="copy"><span>© <span id="yr">${new Date().getFullYear()}</span> ${e(s.name)}</span><span>${e(s.footerNote)}</span>${s.gaId ? '<span><button type="button" class="cerez-link" data-cerez>Çerez tercihi</button></span>' : ''}</div>
   </div>
 </footer>
 <script src="/assets/main.js?v=${ASSET_V}"></script>

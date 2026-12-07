@@ -423,6 +423,8 @@ function organisms() {
   frame(k, { code: 'Header', variant: 'mobil', html: q('home', 'header').outerHTML, width: 375, desc: '1020 altı menü gizli · logo 17px · tema butonu 36px' });
   frame(k, { code: 'Footer', html: q('home', 'footer').outerHTML });
   frame(k, { code: 'Footer', variant: 'mobil', html: q('home', 'footer').outerHTML, width: 375, desc: '640 altı tek kolon' });
+  frame(k, { code: 'Banner/Cookie', html: `<div class="cerez" style="position:static;margin:24px;animation:none"><p>Ziyaret istatistiği için Google Analytics çerezi kullanmak istiyorum. İzin verir misin?</p><div class="cerez-btns"><button type="button" class="btn btn-ghost btn-sm">Reddet</button><button type="button" class="btn btn-ghost btn-sm">Kabul et</button></div></div>`, width: 480, desc: 'canlıda sabit sol alt · seçim yoksa görünür · Analytics yalnız Kabul et ile yüklenir' });
+  frame(k, { code: 'Banner/Cookie', variant: 'mobil', html: `<div class="cerez" style="position:static;margin:24px;animation:none"><p>Ziyaret istatistiği için Google Analytics çerezi kullanmak istiyorum. İzin verir misin?</p><div class="cerez-btns"><button type="button" class="btn btn-ghost btn-sm">Reddet</button><button type="button" class="btn btn-ghost btn-sm">Kabul et</button></div></div>`.replace('margin:24px','margin:12px'), width: 375, desc: '≤640 tam genişlik, butonlar eşit genişlik' });
   const hr = group(og, 'Hero', 'ana sayfa · sayfa · yazı');
   frame(hr, { code: 'Hero/Home', html: q('home', '.hero').outerHTML, home: true });
   frame(hr, { code: 'Hero/Page', variant: 'blog', html: q('blog', '.bhero').outerHTML, home: true });

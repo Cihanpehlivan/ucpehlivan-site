@@ -3,6 +3,20 @@
   var root=document.documentElement;
   try{var s=localStorage.getItem('ucp-theme');if(s)root.setAttribute('data-theme',s);}catch(e){}
   var ctl=null,io=null;
+  // Çerez bandı: Analytics (window.ucpGa, render.js head) yalnız "Kabul et" ile yüklenir. Tercih: localStorage ucp-cerez = evet|hayir.
+  function cerezAl(){try{return localStorage.getItem('ucp-cerez');}catch(e){return null;}}
+  function cerezBant(){
+    if(!window.ucpGa||document.getElementById('cerez'))return;
+    var d=document.createElement('div');d.id='cerez';d.className='cerez';d.setAttribute('role','region');d.setAttribute('aria-label','Çerez tercihi');
+    d.innerHTML='<p>Ziyaret istatistiği için Google Analytics çerezi kullanmak istiyorum. İzin verir misin?</p><div class="cerez-btns"><button type="button" class="btn btn-ghost btn-sm" data-c="hayir">Reddet</button><button type="button" class="btn btn-ghost btn-sm" data-c="evet">Kabul et</button></div>';
+    d.addEventListener('click',function(ev){var b=ev.target.closest('[data-c]');if(!b)return;var v=b.dataset.c;
+      try{localStorage.setItem('ucp-cerez',v);}catch(e){}
+      if(v==='evet')window.ucpGa();
+      else{document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))[location.hostname,'.'+location.hostname,''].forEach(function(dm){document.cookie=n+'=;Max-Age=0;path=/'+(dm?';domain='+dm:'');});});
+        if(window.ucpGaOn){location.reload();return;}}
+      d.remove();});
+    document.body.appendChild(d);
+  }
   window.ucpInit=function(){
     if(ctl)ctl.abort(); if(io)io.disconnect();
     ctl=new AbortController(); var sig={signal:ctl.signal};
@@ -19,6 +33,8 @@
         grid.classList.toggle('feat',feat&&!f);
         grid.querySelectorAll('.bcard').forEach(function(c){c.style.display=(!f||c.dataset.cat===f)?'':'none';});},sig);
     });
+    if(window.ucpGa&&!cerezAl())cerezBant();
+    document.querySelectorAll('[data-cerez]').forEach(function(b){b.addEventListener('click',function(){cerezBant();var f=document.querySelector('#cerez button');if(f)f.focus();},sig);});
     var yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
     var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
     var nums=document.querySelectorAll('.num[data-to]');

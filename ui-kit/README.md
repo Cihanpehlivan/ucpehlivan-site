@@ -47,7 +47,7 @@ Bu klasör yayına girmez. Hosting yalnız `public/` klasörünü yükler.
 | Hareket | Tüm animasyonlar `prefers-reduced-motion: reduce` ile kapanır. |
 | Görsel oranı | Kart kapağı 16:10; paylaşım görseli 1200×630. |
 | İçerik | İşveren, müşteri, marka adı ve rakamı yok; hizmet satışı dili yok (CLAUDE.md §2). Tırnak “ ”, kesme ’. |
-| CTA / izleme | İzleme kodu yok. Yazı sayfasında analitik bilinçli olarak kapalı. |
+| CTA / izleme | CTA kodu yok. Google Analytics yalnız çerez bandında “Kabul et” ile yüklenir (`Banner/Cookie`); “Reddet” `_ga` çerezlerini siler. Footer’daki “Çerez tercihi” bandı yeniden açar. Yazı sayfasında analitik ve bant bilinçli olarak yok. |
 
 ## Açık kalanlar
 
