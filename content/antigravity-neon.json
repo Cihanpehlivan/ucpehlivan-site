@@ -7,8 +7,8 @@
     "seoTitle": "Antigravity’de Gemini 4 Neon Rehberi",
     "kapakBaslik": "Antigravity’de *Neon* dönemi",
     "description": "Google, Gemini 4 Neon ile atak yaptı: Opus 5.5 seviyesinde, daha ucuz ve Pro üyeliğiyle geliyor. Antigravity’de Neon’u kullanmak için kısa rehber.",
-    "ogImage": "/yazi/antigravity-neon/og.png",
-    "ogImageAlt": "Araç testi: Antigravity’de Neon dönemi.",
+    "ogImage": "/yazi/antigravity-neon/og-2.png",
+    "ogImageAlt": "Antigravity + Neon: bıyıklı maskot Antigravity simgesini gösteriyor.",
     "published": "2026-12-07",
     "updated": "2026-12-07",
     "readingMinutes": 5,
@@ -20,11 +20,11 @@
       "Asıl çekici yanı paket: Google AI Pro üyeliğiyle Neon; Antigravity, Gemini uygulaması, 5 TB depolama ve Gemini Notebook gibi birçok ürünle birlikte geliyor."
     ],
     "cover": {
-      "src": "/yazi/antigravity-neon/kapak.webp",
+      "src": "/yazi/antigravity-neon/kapak-2.webp",
       "width": 1536,
       "height": 864,
-      "bg": "#141A30",
-      "alt": "Koyu lacivert zeminde solda “Araç testi” etiketi ve büyük harflerle “Antigravity’de Neon dönemi” yazısı; “Neon” kelimesi mavi. Sağda elinde kahve bardağı tutan bıyıklı maskot, eliyle yazıyı gösteriyor."
+      "bg": "#040E1C",
+      "alt": "Koyu lacivert zeminde üstte büyük harflerle “Antigravity + Neon” yazısı; “Neon” kelimesi mavi. Turuncu gömlekli bıyıklı maskot, elindeki koyu kare simgeyi öne doğru gösteriyor; simgede renk geçişli bir A harfi var."
     },
     "crumbs": {
       "label": "Sayfa yolu",

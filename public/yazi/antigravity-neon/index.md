@@ -3,7 +3,7 @@
 Umut Cihan Pehlivan · 7 Aralık 2026 · 5 dk okuma  
 Kaynak: https://ucpehlivan.web.app/yazi/antigravity-neon/
 
-![Koyu lacivert zeminde solda “Araç testi” etiketi ve büyük harflerle “Antigravity’de Neon dönemi” yazısı; “Neon” kelimesi mavi. Sağda elinde kahve bardağı tutan bıyıklı maskot, eliyle yazıyı gösteriyor.](https://ucpehlivan.web.app/yazi/antigravity-neon/kapak.webp)
+![Koyu lacivert zeminde üstte büyük harflerle “Antigravity + Neon” yazısı; “Neon” kelimesi mavi. Turuncu gömlekli bıyıklı maskot, elindeki koyu kare simgeyi öne doğru gösteriyor; simgede renk geçişli bir A harfi var.](https://ucpehlivan.web.app/yazi/antigravity-neon/kapak-2.webp)
 
 **Özet:** Kodlama ajanlarında uzun süre geride görünen Google, Gemini 4 Neon ile atak yaptı. Neon, Antigravity’de ücretli planların varsayılan modeli. Neon, Claude Opus 5.5 seviyesinde: Artificial Analysis zeka endeksinde 62’ye 59 önde, görev başına maliyeti ise yaklaşık üçte bir daha düşük. Asıl çekici yanı paket: Google AI Pro üyeliğiyle Neon; Antigravity, Gemini uygulaması, 5 TB depolama ve Gemini Notebook gibi birçok ürünle birlikte geliyor.
 
