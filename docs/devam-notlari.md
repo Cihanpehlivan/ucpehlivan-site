@@ -2,6 +2,12 @@
 
 CLAUDE.md §11'de yalnız son 3 not durur. Daha eski notlar buraya, **en üste** taşınır (yeniden eskiye). Güncel açık işler CLAUDE.md §11 › "Açık işler" listesindedir; buradaki "Açık kalan" satırları o günün durumudur.
 
+### 2026-11-26 — “Araç değil sonuç” yazısı yayına alındı (Windows, Git + Node)
+- **Yapılan:** `content/arac-degil-sonuc.json`: `published` ve `updated` 2026-11-27 (ikisi eşit olunca “Güncellendi” satırı çıkmaz); sayfa ve `index.md` yeniden üretildi, push `9a41d78`, kontrol + yayın başarılı. Admin’de (Claude in Chrome) durum Taslak → Yayında; kart tarihi zaten 2026-11-27. /blog/’da iki yazı görünüyor.
+- **Karar:** Yayın tarihi sahibinin isteğiyle bir gün ileri (27 Kasım) yazıldı.
+- **Açık kalan:** Statik HTML (ana sayfa, /blog/, sitemap, feed) bir sonraki zamanlı yayında Firestore’dan yenilenir. Kaydet sonrası hemen sekme değiştirince yine `confirm` penceresi açıldı; kayıt yine de gitti.
+- **Sonraki adım:** LinkedIn özeti + link; Search Console’da `/yazi/arac-degil-sonuc/` dizine ekleme isteği.
+
 ### 2026-11-26 — Videolar bölümünde Shorts gösterilmiyor (Windows, Git + Node)
 - **Yapılan:** Yeni Short (BSacQCV4DpI) canlı `videos.json`'a girmişti. `scripts/youtube.mjs` artık önce `UULF…` (yalnız normal videolar) RSS'ini okur. Okunamazsa `UU…`/kanal RSS'i okunur ve `UUSH…` (Shorts) listesindekiler + başlık/açıklamasında `#shorts` geçenler elenir; yedek `videos.json` da `#shorts` ile süzülür. İki yol yerelde denendi: yalnız HNUQM67acj8 kalıyor. (`/shorts/<id>` yönlendirme kontrolü bu ortamda her videoya 303 verdiği için kullanılmadı.)
 - **Karar:** Sitede Shorts yok; yalnız normal videolar (sahibinin isteği).

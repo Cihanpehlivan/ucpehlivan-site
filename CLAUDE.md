@@ -361,6 +361,7 @@ Not eklerken **Açık işler** listesini de güncelle: biten işi sil, yeni aç�
 
 | İş | Kimde | Not |
 |---|---|---|
+| `/yazi/antigravity-neon/` admin kaydı + Search Console + LinkedIn | Sahibi + Claude | 2026-12-07 canlıya alındı; kayıt olmadan /blog/ kartı yok (ayrıntı: o günün notu). |
 | Search Console: site haritası "Getirilemedi" | Sahibi + Claude | **2026-11-30 teşhis:** Dosya sağlam (200, `application/xml`, geçerli, robots.txt'te). Google haritayı **hiç denememiş** (son okuma yok). Tarama istatistikleri: 90 günde 19 istek, amaç %100 “Yenile”, dizinde yalnız ana sayfa, host sorunsuz. Sebep: Google bu siteye düşük öncelik veriyor (yeni, dış link yok). `/sitemap.xml?v=20261130` ayrıca gönderildi (22 Kas kaydı duruyor; silme). Tek hata `/favicon.ico` 404 → `/icon-192.png`'ye 301 (`19d5cbe`). **Çözüm:** profil linkleri (aşağıdaki iş), kota açılınca dizine ekleme istekleri, Bing; sonra bekle. Search Console hesabı `/u/0`. |
 | Profillerden siteye link (LinkedIn “Web sitesi”, GitHub profil + README, YouTube kanal linkleri) | Sahibi | Google yeni siteyi linkten bulur (SEO turu 2026-11-22) |
 | Bing Webmaster Tools | Sahibi | Search Console'dan içe aktar (site haritası "Başarılı" olmadan da çalışır) |
@@ -376,6 +377,12 @@ Not eklerken **Açık işler** listesini de güncelle: biten işi sil, yeni aç�
 | Marka: maskot 2x kaynak (480×590), kökteki `[1]` adlı marka dosyaları, hero 4 satır | Sahibi | 2026-11-22 marka katmanı notu |
 | Marka: yasak biçimler (sol çizgili kutular `.yz-example`, `.yz-whybox`, `.yz-lesson`, `.yb-o`, `.yb-t-risk`; `.yz-claim` gölgesi; bölüm şeridi gradient'i) | Sahibi karar verirse Claude | Düzen değişikliği sayılır, ayrı iş |
 
+### 2026-12-07 — Yeni yazı: Antigravity’de Gemini 4 Neon (/yazi/antigravity-neon/) (Mac, Git + Node, gh yok)
+- **Yapılan:** Sahibinin konu notundan (Antigravity + Neon trendi, “nasıl kullanılır, neden sevildi”) blok biçimli yazı: 5 bölüm (anket, model `report` tablosu, Neon/Carbon `stack`, Orchestrator `flow`, 5 adım + `questions`). Kapak şablondan (`build-kapak.mjs`, “Antigravity’de *Neon* dönemi”, kenar `#141A30`). 301 `/blog/antigravity-neon`. Masaüstü + 375 px + etkileşimler yerelde kontrol edildi. Sahibinin isteğiyle önizleme atlanıp main’e birleştirildi (canlı).
+- **Karar:** Rakam ve özellikler yalnız Google’ın kaynaklarından (Antigravity blogu 18 Kas 2026, model dokümanı), kaynak linkiyle. Üçüncü taraf kota testleri ve doğrulanmamış “30 Kasım Argon kaldırıldı” bilgisi alınmadı. Metin öneri/rehber dilinde, sahibine ait deneyim yok.
+- **Ders:** Önizleme iş akışı elle başlatılırken “Use workflow from” dalı seçilmezse main yayınlanır (yazı gelmez). Mac’te `gh` yok: iş akışını sahibi başlatıyor; `gh auth login` yapılırsa Claude başlatır. Masaüstündeki eski `ucpehlivan` klasörü güncel değil; repo `~/Desktop/ucpehlivan-site`.
+- **Açık kalan:** Admin kaydı (slug `antigravity-neon`, Özel sayfa adresi `/yazi/antigravity-neon/`, kategori `"AI "`, Yazı türü Araç testi, kapak `/yazi/antigravity-neon/kapak.webp`, Yayında); kayıt olmadan /blog/ ve ana sayfa kartı çıkmaz. Search Console, LinkedIn taslağı. `yazi/antigravity-neon` dalı GitHub’da duruyor.
+- **Sonraki adım:** Admin kaydı → /blog/ ilk kart kontrolü → LinkedIn özeti + link.
 ### 2026-11-30 — Yeni yazı: “Max” modu (/yazi/max-modu/) (Windows, Git + Node)
 - **Yapılan:** Sahibinin infografiğinden (effort/düşünme modu verisi) blok biçimli yazı: 5 bölüm (anket, 2 `report` tablo, `stack`, `flow`, `questions`). `yazi-blok.mjs` düz metinde `[metin](https://…)` dış linki tanıyor. Kapak = sahibinin görseli (`kapak.webp` + `og.png`, kenar `#060C18`), 301 `/blog/max-modu`. Önce `yazi/max-modu` dalında önizleme, sonra main (`c3c78c0`), kontrol + otomatik canlı başarılı. Admin kaydı (Claude in Chrome): slug `max-modu`, özel adres, kategori `"AI "`, kapak `/yazi/max-modu/kapak.webp`, Yayında. /blog/ ilk kart doğrulandı.
 - **Karar:** Rakamlar dış kaynaktan (Priors & Artificial Analysis, 25 Kas 2026; derleyen @AdamHolterer); sahibi kaynak adı + linkle kullanılmasını onayladı. Yazıda sahibinin ağzından **uydurma deneyim yazılmaz** (ilk taslaktaki Claude/Max anekdotları yanlıştı, çıkarıldı; metin öneri dilinde). Önizleme gereken işte main yerine dalda çalış (main push = canlı).
@@ -388,8 +395,3 @@ Not eklerken **Açık işler** listesini de güncelle: biten işi sil, yeni aç�
 - **Karar:** Yayındaki görsel değişince yeni dosya adı (önbellek 7 gün).
 - **Açık kalan:** Eski kapak/og dosyaları sahibinin onayıyla silindi (push `96023df`; klasörde yalnız `kapak-6.webp`, `og-4.png`). LinkedIn önizlemesi eskiyse Post Inspector ile yenile.
 - **Sonraki adım:** LinkedIn özeti + link; Search Console dizine ekleme.
-### 2026-11-26 — “Araç değil sonuç” yazısı yayına alındı (Windows, Git + Node)
-- **Yapılan:** `content/arac-degil-sonuc.json`: `published` ve `updated` 2026-11-27 (ikisi eşit olunca “Güncellendi” satırı çıkmaz); sayfa ve `index.md` yeniden üretildi, push `9a41d78`, kontrol + yayın başarılı. Admin’de (Claude in Chrome) durum Taslak → Yayında; kart tarihi zaten 2026-11-27. /blog/’da iki yazı görünüyor.
-- **Karar:** Yayın tarihi sahibinin isteğiyle bir gün ileri (27 Kasım) yazıldı.
-- **Açık kalan:** Statik HTML (ana sayfa, /blog/, sitemap, feed) bir sonraki zamanlı yayında Firestore’dan yenilenir. Kaydet sonrası hemen sekme değiştirince yine `confirm` penceresi açıldı; kayıt yine de gitti.
-- **Sonraki adım:** LinkedIn özeti + link; Search Console’da `/yazi/arac-degil-sonuc/` dizine ekleme isteği.
