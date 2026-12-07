@@ -11,6 +11,7 @@
       { "source": "/yazi/prompt-brief/:dosya", "destination": "/yazi/prompt-muhendisligi/:dosya", "type": 301 },
       { "source": "/blog/arac-degil-sonuc{,/,/index.html}", "destination": "/yazi/arac-degil-sonuc/", "type": 301 },
       { "source": "/blog/max-modu{,/,/index.html}", "destination": "/yazi/max-modu/", "type": 301 },
+      { "source": "/blog/antigravity-neon{,/,/index.html}", "destination": "/yazi/antigravity-neon/", "type": 301 },
       { "source": "/favicon.ico", "destination": "/icon-192.png", "type": 301 },
       { "source": "/index.html", "destination": "/", "type": 301 },
       { "source": "/blog/index.html", "destination": "/blog/", "type": 301 },
