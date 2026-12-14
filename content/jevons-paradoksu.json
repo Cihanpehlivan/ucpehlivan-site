@@ -1,0 +1,381 @@
+{
+  "format": "blok",
+  "_not": "Blok biçimli interaktif yazı. Üretim: scripts/build-yazi-blok.mjs. Kaynak fikir: sahibinin X gönderisi (@pehlivanai, 14 Aralık 2026, Jevons Paradoksu infografiği). Rakamlar a16z Charts of the Week (11 Aralık 2026; veri Ornn Data + OpenRouter) ve a16z'nin X gönderisinden (Nisan'dan bu yana: token ~10x, harcama ~3x, fiyat ~%70 düşüş). a16z yazısındaki 'blended price/token down ~30%' (yılbaşından) cümlesi 10x/3x ile çelişiyor; X gönderisinin Nisan rakamları kullanıldı. Sahibi kaynak adı + link ile kullanımı onayladı (2026-12-14). Sahibinin ağzından deneyim yazılmadı.",
+  "meta": {
+    "path": "/yazi/jevons-paradoksu/",
+    "title": "Token Ucuzladı, Fatura Büyüdü: Yapay Zekada Jevons Paradoksu",
+    "seoTitle": "Token Ucuzladı, Fatura Büyüdü",
+    "kapakBaslik": "Token ucuzladı, *fatura* büyüdü",
+    "description": "Token fiyatı 8 ayda %71 düştü, kullanım 10 kat arttı, toplam harcama 3 katına çıktı. Yapay zeka pahalanmıyor; onu çok daha fazla kullanıyoruz.",
+    "ogImage": "/yazi/jevons-paradoksu/og.png",
+    "ogImageAlt": "Token ucuzladı, fatura büyüdü: Yapay zekada Jevons Paradoksu.",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "readingMinutes": 4,
+    "kicker": "Sahadan not",
+    "summaryLabel": "Özet",
+    "summary": [
+      "Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Aynı dönemde kullanılan token 10 kat arttı, toplam harcama 3 katına çıktı.",
+      "Bu, Jevons Paradoksu: Bir şey ucuzlayınca daha az harcamayız, onu çok daha fazla kullanırız.",
+      "Kullanımı patlatan şey ajanlar. Ajanlar insanlardan yaklaşık 10 kat fazla token harcıyor ve bunu önbellek sayesinde karşılanabilir bir maliyetle yapıyor."
+    ],
+    "cover": {
+      "src": "/yazi/jevons-paradoksu/kapak.webp",
+      "width": 1536,
+      "height": 864,
+      "bg": "#141A30",
+      "alt": "Koyu lacivert zeminde solda büyük harflerle “Token ucuzladı, fatura büyüdü” yazısı; “fatura” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor."
+    },
+    "crumbs": {
+      "label": "Sayfa yolu",
+      "home": "Ana sayfa",
+      "blog": "Yazılar"
+    },
+    "share": {
+      "label": "Bu yazıyı paylaş",
+      "linkedin": "LinkedIn'de paylaş",
+      "x": "X'te paylaş",
+      "copy": "Linki kopyala",
+      "native": "Paylaş"
+    },
+    "_faq_not": "Yalnız yapılandırılmış veri (FAQPage). Cevaplar yazıda görünen cümlelerdir. Metin değişirse burayı da eşitle.",
+    "faq": [
+      {
+        "q": "Yapay zeka pahalanıyor mu?",
+        "a": "Token başına fiyat düşüyor. Nisan 2026’dan bu yana yaklaşık %71 düştü. Aynı dönemde kullanılan token 10 kat arttı. Bu yüzden toplam harcama 3 katına çıktı. Yapay zeka pahalanmıyor; onu çok daha fazla kullanıyoruz."
+      },
+      {
+        "q": "Jevons Paradoksu nedir?",
+        "a": "1865’te ekonomist William Jevons bir şey fark etti: Buhar makineleri kömürü daha verimli yaktıkça İngiltere’nin kömür tüketimi azalmadı, arttı. Bir şey ucuzlayınca daha az harcamayız, onu çok daha fazla kullanırız."
+      },
+      {
+        "q": "Token kullanımı neden bu kadar arttı?",
+        "a": "En büyük sebep ajanlar. OpenRouter verisine göre ajan olarak sınıflanan API anahtarları, insanlardan yaklaşık 10 kat fazla token harcıyor. Ajanlar tokenların yüzde 79’unu kullanıyor ama üretilen cevapların yalnız yüzde 21’ini oluşturuyor."
+      }
+    ]
+  },
+  "ui": {
+    "navLabel": "Bölümler",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "copyFailed": "Kopyalanamadı, metni elle seç"
+  },
+  "sections": [
+    {
+      "id": "giris",
+      "num": "01",
+      "nav": "Pahalanıyor mu?",
+      "head": true,
+      "blocks": [
+        {
+          "type": "summary"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Yapay zeka hakkında sık duyulan bir cümle var: “Bu teknoloji pahalanacak, şirketler zarar ediyor.”",
+            "Veriler başka bir şey söylüyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık **%71 düştü**. Aynı işi yaptırmak artık çok daha ucuz.",
+            "Ama fatura küçülmedi. Aynı dönemde toplam harcama **3 katına çıktı**. Çünkü kullanım 10 kat arttı ve artmaya devam ediyor.",
+            "Yapay zeka pahalanmıyor. Onu çok daha fazla kullanıyoruz."
+          ]
+        },
+        {
+          "type": "poll",
+          "question": "Sence yapay zeka ucuzluyor mu, pahalanıyor mu?",
+          "options": [
+            {
+              "key": "ucuz",
+              "label": "Ucuzluyor",
+              "reply": "Token başına fiyat için doğru. Ama toplam fatura için durum farklı. 02. bölüme bak."
+            },
+            {
+              "key": "pahali",
+              "label": "Pahalanıyor",
+              "reply": "Faturan büyüyorsa haklısın. Ama sebep fiyat değil, kullanım. 02. bölüme bak."
+            },
+            {
+              "key": "bilmiyorum",
+              "label": "Emin değilim",
+              "reply": "İkisi de doğru: Birim fiyat düşüyor, toplam harcama artıyor. Aşağıdaki üç rakam bunu gösteriyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rakamlar",
+      "num": "02",
+      "nav": "Üç rakam",
+      "title": "Üç rakam: Fiyat düştü, fatura büyüdü",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Hesap basit: Fiyat × kullanım = toplam harcama. Fiyat düştü ama kullanım ondan çok daha hızlı arttı."
+          ]
+        },
+        {
+          "type": "report",
+          "label": "Göster",
+          "note": "Nisan 2026’dan bu yana",
+          "options": [
+            {
+              "key": "degisim",
+              "label": "Değişim"
+            },
+            {
+              "key": "carpan",
+              "label": "Değişim + çarpan"
+            }
+          ],
+          "cols": [
+            "Ölçü",
+            "Değişim"
+          ],
+          "rows": [
+            {
+              "task": "Token başına fiyat",
+              "status": "%71 düştü",
+              "tag": "normal",
+              "tagLabel": "× 0,29",
+              "why": "Aynı işi yaptırmak artık çok daha ucuz."
+            },
+            {
+              "task": "Kullanılan token",
+              "status": "10 kat arttı",
+              "tag": "onemli",
+              "tagLabel": "× 10,4",
+              "why": "Ajanlar ve uzun işler yüzünden patladı."
+            },
+            {
+              "task": "Toplam harcama",
+              "status": "3 kat arttı",
+              "tag": "risk",
+              "tagLabel": "× 3,0",
+              "why": "Ucuzlamaya rağmen fatura üçe katlandı."
+            }
+          ],
+          "caption": {
+            "degisim": "Fiyat düştü, kullanım ve harcama arttı.",
+            "carpan": "0,29 × 10,4 ≈ 3,0. **Fiyattaki düşüş, kullanımdaki artışın yanında küçük kalıyor.**"
+          }
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Kaynak: [a16z Charts of the Week](https://www.a16z.news/p/charts-of-the-week-agents-take-cache) (11 Aralık 2026) ve a16z’nin [X gönderisi](https://x.com/a16z/status/2132135972896936425). Veriler Ornn Data ve OpenRouter’dan. a16z’nin kendi notu: Bu veriler tüm pazarı tam temsil etmiyor, rakamlar yön gösterir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jevons",
+      "num": "03",
+      "nav": "Jevons Paradoksu",
+      "title": "Jevons Paradoksu nedir?",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "1865’te ekonomist **William Jevons** bir şey fark etti: Buhar makineleri kömürü daha verimli yaktıkça İngiltere’nin kömür tüketimi azalmadı, **arttı**.",
+            "Sebep şu: Kömür daha verimli kullanılınca buhar gücü ucuzladı. Ucuz buhar gücü yeni fabrikaları, yeni makineleri ve yeni işleri mümkün kıldı. Toplam tüketim büyüdü.",
+            "Bugün aynısı token’da oluyor. Fiyat düştükçe ajanlar, uzun belgeler ve daha çok deneme mümkün hâle geliyor."
+          ]
+        },
+        {
+          "type": "flow",
+          "label": "Aynı döngü, iki dönem",
+          "options": [
+            {
+              "key": "komur",
+              "label": "1865 · Kömür",
+              "who": "Buhar makinesi"
+            },
+            {
+              "key": "token",
+              "label": "2026 · Token",
+              "who": "Yapay zeka modeli"
+            }
+          ],
+          "steps": [
+            "Verim artıyor",
+            "Birim maliyet düşüyor",
+            "Yeni kullanım alanı açılıyor"
+          ],
+          "result": {
+            "komur": "Kömür tüketimi azalmadı, arttı",
+            "token": "Token kullanımı 10 kat, toplam harcama 3 kat arttı"
+          },
+          "caption": "Bir şey ucuzlayınca daha az harcamayız, daha çok kullanırız."
+        }
+      ]
+    },
+    {
+      "id": "ajanlar",
+      "num": "04",
+      "nav": "Kullanım neden patladı?",
+      "title": "Kullanım neden patladı? Ajanlar",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Kullanımı büyüten asıl şey ajanlar. Bir soruya bir cevap veren sohbetten farklı olarak ajan bir işi baştan sona yürütüyor: planlıyor, dosya okuyor, deniyor, kontrol ediyor, tekrar deniyor.",
+            "OpenRouter verisine göre ajan olarak sınıflanan API anahtarları, insanlardan **yaklaşık 10 kat** fazla token harcıyor. Ajanlar tokenların **yüzde 79’unu** kullanıyor ama üretilen cevapların yalnız **yüzde 21’ini** oluşturuyor. Yani ajan, her cevap için çok daha fazla okuyor ve düşünüyor."
+          ]
+        },
+        {
+          "type": "stack",
+          "label": "Bir iş kaç token harcar?",
+          "options": [
+            {
+              "key": "sohbet",
+              "label": "Sohbet"
+            },
+            {
+              "key": "ajan",
+              "label": "Ajan"
+            }
+          ],
+          "base": {
+            "label": "Soru + cevap",
+            "note": "Tek tur"
+          },
+          "extra": [
+            {
+              "label": "Uzun bağlam: dosyalar, belgeler",
+              "size": 3
+            },
+            {
+              "label": "Döngü: planla, yap, kontrol et",
+              "size": 3
+            },
+            {
+              "label": "Tekrar deneme",
+              "size": 2
+            }
+          ],
+          "caption": {
+            "sohbet": "Sohbette bir soru, bir cevap.",
+            "ajan": "Ajan aynı işi birçok turda yapıyor. Token harcaması katlanıyor."
+          }
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Bu kadar token’ı karşılanabilir yapan şey önbellek (cache). Ajan her turda aynı bağlamı baştan üretmiyor, önceden okunmuş token’ı tekrar kullanıyor. OpenRouter’a göre ajanların girdi token’larının **yüzde 93’ü** önbellekten geliyor. İnsanlarda bu oran yaklaşık yüzde 28.",
+            "Fiyattaki düşüş tokenları ucuzlatıyor. Ama token’ı üreten donanım ucuzlamıyor. Aynı dönemde GPU kiraları da arttı:"
+          ]
+        },
+        {
+          "type": "report",
+          "label": "Göster",
+          "note": "GPU kiralama fiyatı, aynı dönem",
+          "options": [
+            {
+              "key": "gpu",
+              "label": "Değişim"
+            },
+            {
+              "key": "gpunot",
+              "label": "Değişim + yön"
+            }
+          ],
+          "cols": [
+            "GPU",
+            "Kira değişimi"
+          ],
+          "rows": [
+            {
+              "task": "H200",
+              "status": "2,2 kat",
+              "tag": "risk",
+              "tagLabel": "Arttı",
+              "why": "En çok artan"
+            },
+            {
+              "task": "B200",
+              "status": "2,1 kat",
+              "tag": "risk",
+              "tagLabel": "Arttı",
+              "why": ""
+            },
+            {
+              "task": "H100",
+              "status": "+%68",
+              "tag": "risk",
+              "tagLabel": "Arttı",
+              "why": ""
+            },
+            {
+              "task": "RTX PRO 6000",
+              "status": "+%47",
+              "tag": "risk",
+              "tagLabel": "Arttı",
+              "why": ""
+            },
+            {
+              "task": "A100",
+              "status": "−%16",
+              "tag": "normal",
+              "tagLabel": "Düştü",
+              "why": "En eski kuşak"
+            }
+          ],
+          "caption": {
+            "gpu": "Token ucuzlarken GPU’ya talep arttı.",
+            "gpunot": "Yalnız en eski kuşak A100 ucuzladı. **Talep, ucuzlayan token’ın arkasından donanıma da yansıyor.**"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fatura",
+      "num": "05",
+      "nav": "Kendi faturana bak",
+      "title": "Kendi faturana bak",
+      "end": true,
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Token fiyatının düşmesi, faturanın küçüleceği anlamına gelmiyor. Ucuzlayan her token yeni bir kullanım alanı açıyor. Bu yüzden asıl bakılması gereken şey birim fiyat değil, toplam harcama ve karşılığında çıkan iş."
+          ]
+        },
+        {
+          "type": "questions",
+          "intro": "Yapay zeka harcamanı kontrol etmek için üç soru:",
+          "items": [
+            "Harcamanı token fiyatıyla değil, aylık toplam faturayla mı takip ediyorsun?",
+            "Ajanlara verdiğin işlerin kaç token harcadığını biliyor musun?",
+            "Aynı bağlamı tekrar gönderen işlerde önbellekten yararlanıyor musun?"
+          ],
+          "rule": "Üçüne de “evet” diyorsan faturan kontrolde. Değilse önce toplam harcamayı ve ajan işlerini ölçmeye başla.",
+          "tryLabel": "Kendi kullanımın için dene",
+          "checkHint": "“Evet” dediklerini işaretle",
+          "verdict": {
+            "yes": "Faturan kontrolde. Ucuzlayan token’ı yeni işlere harcayabilirsin.",
+            "wait": "Evet dediklerin"
+          },
+          "need": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "closing",
+          "paragraphs": [
+            "Bir şey ucuzlayınca daha az harcamayız, daha çok kullanırız. 1865’te kömürde böyleydi, bugün token’da böyle. Yapay zeka pahalanmıyor; onunla yaptığımız iş büyüyor."
+          ],
+          "linkedin": {
+            "label": "LinkedIn'de takip et",
+            "href": "https://www.linkedin.com/in/umutcihanpehlivan/"
+          }
+        },
+        {
+          "type": "share"
+        }
+      ]
+    }
+  ]
+}
