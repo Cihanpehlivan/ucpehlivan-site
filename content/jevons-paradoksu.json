@@ -1,30 +1,30 @@
 {
   "format": "blok",
-  "_not": "Blok biçimli interaktif yazı. Üretim: scripts/build-yazi-blok.mjs. Kaynak fikir: sahibinin X gönderisi (@pehlivanai, 14 Aralık 2026, Jevons Paradoksu infografiği). Rakamlar a16z Charts of the Week (11 Aralık 2026; veri Ornn Data + OpenRouter) ve a16z'nin X gönderisinden (Nisan'dan bu yana: token ~10x, harcama ~3x, fiyat ~%70 düşüş). a16z yazısındaki 'blended price/token down ~30%' (yılbaşından) cümlesi 10x/3x ile çelişiyor; X gönderisinin Nisan rakamları kullanıldı. Sahibi kaynak adı + link ile kullanımı onayladı (2026-12-14). Sahibinin ağzından deneyim yazılmadı.",
+  "_not": "Blok biçimli interaktif yazı. Üretim: scripts/build-yazi-blok.mjs. Kaynak fikir: sahibinin X gönderisi (@pehlivanai, 14 Aralık 2026, Jevons Paradoksu infografiği). Rakamlar a16z Charts of the Week (11 Aralık 2026; veri Ornn Data + OpenRouter) ve a16z'nin X gönderisinden (Nisan'dan bu yana: token ~10x, harcama ~3x, fiyat ~%70 düşüş). a16z yazısındaki 'blended price/token down ~30%' (yılbaşından) cümlesi 10x/3x ile çelişiyor; X gönderisinin Nisan rakamları kullanıldı. Sahibi kaynak adı + link ile kullanımı onayladı (2026-12-14). Sahibinin ağzından deneyim yazılmadı. Revizyon (2026-12-14, sahibinin isteği): ana fikir “zam gelecek beklentisinin tersine yapay zeka ucuzluyor; kullanım arttığı için harcama artıyor”.",
   "meta": {
     "path": "/yazi/jevons-paradoksu/",
-    "title": "Token Ucuzladı, Fatura Büyüdü: Yapay Zekada Jevons Paradoksu",
-    "seoTitle": "Token Ucuzladı, Fatura Büyüdü",
-    "kapakBaslik": "Token ucuzladı, *fatura* büyüdü",
-    "description": "Token fiyatı 8 ayda %71 düştü, kullanım 10 kat arttı, toplam harcama 3 katına çıktı. Yapay zeka pahalanmıyor; onu çok daha fazla kullanıyoruz.",
-    "ogImage": "/yazi/jevons-paradoksu/og.png",
-    "ogImageAlt": "Token ucuzladı, fatura büyüdü: Yapay zekada Jevons Paradoksu.",
+    "title": "Yapay Zeka Pahalanmıyor, Ucuzluyor: Peki Fatura Neden Büyüyor?",
+    "seoTitle": "Yapay Zeka Pahalanmıyor, Ucuzluyor",
+    "kapakBaslik": "Yapay zeka *ucuzluyor*",
+    "description": "“Şirketler zarar ediyor, zam gelecek” deniyor. Veriler tersini gösteriyor: Token fiyatı 8 ayda %71 düştü. Harcamayı büyüten fiyat değil, kullanım.",
+    "ogImage": "/yazi/jevons-paradoksu/og-2.png",
+    "ogImageAlt": "Yapay zeka pahalanmıyor, ucuzluyor: Token fiyatı düşüyor, kullanım artıyor.",
     "published": "2026-12-14",
     "updated": "2026-12-14",
     "readingMinutes": 4,
     "kicker": "Sahadan not",
     "summaryLabel": "Özet",
     "summary": [
-      "Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Aynı dönemde kullanılan token 10 kat arttı, toplam harcama 3 katına çıktı.",
-      "Bu, Jevons Paradoksu: Bir şey ucuzlayınca daha az harcamayız, onu çok daha fazla kullanırız.",
-      "Kullanımı patlatan şey ajanlar. Ajanlar insanlardan yaklaşık 10 kat fazla token harcıyor ve bunu önbellek sayesinde karşılanabilir bir maliyetle yapıyor."
+      "Sık duyulan beklenti: Yapay zeka şirketleri zarar ediyor, bu yüzden yakında zam gelecek. Veriler bunun tersini gösteriyor.",
+      "Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Yapay zeka pahalanmıyor, ucuzluyor.",
+      "Toplam harcama yine de 3 katına çıktı. Sebep fiyat değil, kullanım: Kullanılan token 10 kat arttı. Ucuzlayan şeyi daha çok kullanıyoruz (Jevons Paradoksu)."
     ],
     "cover": {
-      "src": "/yazi/jevons-paradoksu/kapak.webp",
+      "src": "/yazi/jevons-paradoksu/kapak-2.webp",
       "width": 1536,
       "height": 864,
       "bg": "#141A30",
-      "alt": "Koyu lacivert zeminde solda büyük harflerle “Token ucuzladı, fatura büyüdü” yazısı; “fatura” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor."
+      "alt": "Koyu lacivert zeminde solda büyük harflerle “Yapay zeka ucuzluyor” yazısı; “ucuzluyor” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor."
     },
     "crumbs": {
       "label": "Sayfa yolu",
@@ -41,8 +41,12 @@
     "_faq_not": "Yalnız yapılandırılmış veri (FAQPage). Cevaplar yazıda görünen cümlelerdir. Metin değişirse burayı da eşitle.",
     "faq": [
       {
-        "q": "Yapay zeka pahalanıyor mu?",
-        "a": "Token başına fiyat düşüyor. Nisan 2026’dan bu yana yaklaşık %71 düştü. Aynı dönemde kullanılan token 10 kat arttı. Bu yüzden toplam harcama 3 katına çıktı. Yapay zeka pahalanmıyor; onu çok daha fazla kullanıyoruz."
+        "q": "Yapay zekaya zam gelecek mi?",
+        "a": "Sık duyulan beklenti şu: Yapay zeka şirketleri zarar ediyor, bu fiyatlar sürmez, yakında zam gelecek. Veriler bunun tersini gösteriyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Yapay zeka pahalanmıyor, ucuzluyor."
+      },
+      {
+        "q": "Yapay zeka ucuzluyorsa harcama neden artıyor?",
+        "a": "Toplam harcama 3 katına çıktı. Ama sebep fiyat değil, kullanım: Aynı dönemde kullanılan token 10 kat arttı. Harcamayı büyüten fiyat değil, kullanım."
       },
       {
         "q": "Jevons Paradoksu nedir?",
@@ -64,7 +68,7 @@
     {
       "id": "giris",
       "num": "01",
-      "nav": "Pahalanıyor mu?",
+      "nav": "Zam gelecek mi?",
       "head": true,
       "blocks": [
         {
@@ -73,30 +77,30 @@
         {
           "type": "prose",
           "paragraphs": [
-            "Yapay zeka hakkında sık duyulan bir cümle var: “Bu teknoloji pahalanacak, şirketler zarar ediyor.”",
-            "Veriler başka bir şey söylüyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık **%71 düştü**. Aynı işi yaptırmak artık çok daha ucuz.",
-            "Ama fatura küçülmedi. Aynı dönemde toplam harcama **3 katına çıktı**. Çünkü kullanım 10 kat arttı ve artmaya devam ediyor.",
-            "Yapay zeka pahalanmıyor. Onu çok daha fazla kullanıyoruz."
+            "Yapay zeka hakkında sık duyulan bir beklenti var: “Yapay zeka şirketleri zarar ediyor. Bu fiyatlar sürmez. Yakında zam gelecek.”",
+            "Veriler bunun tersini gösteriyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık **%71 düştü**. Aynı işi yaptırmak artık çok daha ucuz. Yapay zeka pahalanmıyor, **ucuzluyor**.",
+            "Peki “fatura büyüyor” hissi nereden geliyor? Aynı dönemde toplam harcama gerçekten 3 katına çıktı. Ama sebep fiyat değil. Kullanım 10 kat arttı ve artmaya devam ediyor.",
+            "Kısacası: Birim fiyat düşüyor, kullanım artıyor, harcama da haliyle büyüyor."
           ]
         },
         {
           "type": "poll",
-          "question": "Sence yapay zeka ucuzluyor mu, pahalanıyor mu?",
+          "question": "Sence yapay zekaya zam gelecek mi?",
           "options": [
             {
-              "key": "ucuz",
-              "label": "Ucuzluyor",
-              "reply": "Token başına fiyat için doğru. Ama toplam fatura için durum farklı. 02. bölüme bak."
+              "key": "evet",
+              "label": "Evet, gelecek",
+              "reply": "Sık duyulan beklenti bu. Ama son sekiz ayın verisi tersini gösteriyor. 02. bölüme bak."
             },
             {
-              "key": "pahali",
-              "label": "Pahalanıyor",
-              "reply": "Faturan büyüyorsa haklısın. Ama sebep fiyat değil, kullanım. 02. bölüme bak."
+              "key": "hayir",
+              "label": "Hayır, ucuzlayacak",
+              "reply": "Son sekiz ayın verisi de bunu gösteriyor: Token başına fiyat yaklaşık %71 düştü."
             },
             {
               "key": "bilmiyorum",
               "label": "Emin değilim",
-              "reply": "İkisi de doğru: Birim fiyat düşüyor, toplam harcama artıyor. Aşağıdaki üç rakam bunu gösteriyor."
+              "reply": "Aşağıdaki üç rakam iki şeyi birlikte gösteriyor: Fiyat düşüyor, harcama artıyor."
             }
           ]
         }
@@ -105,13 +109,13 @@
     {
       "id": "rakamlar",
       "num": "02",
-      "nav": "Üç rakam",
-      "title": "Üç rakam: Fiyat düştü, fatura büyüdü",
+      "nav": "Fiyat düşüyor",
+      "title": "Rakamlar: Fiyat düştü, kullanım arttı",
       "blocks": [
         {
           "type": "prose",
           "paragraphs": [
-            "Hesap basit: Fiyat × kullanım = toplam harcama. Fiyat düştü ama kullanım ondan çok daha hızlı arttı."
+            "Zam beklentisi doğru olsaydı token fiyatı yükselirdi. Tersi oldu. Hesap basit: Fiyat × kullanım = toplam harcama. Fiyat düştü ama kullanım ondan çok daha hızlı arttı."
           ]
         },
         {
@@ -156,8 +160,8 @@
             }
           ],
           "caption": {
-            "degisim": "Fiyat düştü, kullanım ve harcama arttı.",
-            "carpan": "0,29 × 10,4 ≈ 3,0. **Fiyattaki düşüş, kullanımdaki artışın yanında küçük kalıyor.**"
+            "degisim": "Fiyat düştü. Kullanım ve harcama arttı.",
+            "carpan": "0,29 × 10,4 ≈ 3,0. **Harcamayı büyüten fiyat değil, kullanım.**"
           }
         },
         {
@@ -172,14 +176,14 @@
       "id": "jevons",
       "num": "03",
       "nav": "Jevons Paradoksu",
-      "title": "Jevons Paradoksu nedir?",
+      "title": "Ucuzlayınca neden daha çok harcıyoruz? Jevons Paradoksu",
       "blocks": [
         {
           "type": "prose",
           "paragraphs": [
             "1865’te ekonomist **William Jevons** bir şey fark etti: Buhar makineleri kömürü daha verimli yaktıkça İngiltere’nin kömür tüketimi azalmadı, **arttı**.",
             "Sebep şu: Kömür daha verimli kullanılınca buhar gücü ucuzladı. Ucuz buhar gücü yeni fabrikaları, yeni makineleri ve yeni işleri mümkün kıldı. Toplam tüketim büyüdü.",
-            "Bugün aynısı token’da oluyor. Fiyat düştükçe ajanlar, uzun belgeler ve daha çok deneme mümkün hâle geliyor."
+            "Bugün aynısı token’da oluyor. Fiyat düştükçe ajanlar, uzun belgeler ve daha çok deneme mümkün hâle geliyor. Ucuzlayan şeyi daha çok kullanıyoruz."
           ]
         },
         {
@@ -263,7 +267,7 @@
           "type": "prose",
           "paragraphs": [
             "Bu kadar token’ı karşılanabilir yapan şey önbellek (cache). Ajan her turda aynı bağlamı baştan üretmiyor, önceden okunmuş token’ı tekrar kullanıyor. OpenRouter’a göre ajanların girdi token’larının **yüzde 93’ü** önbellekten geliyor. İnsanlarda bu oran yaklaşık yüzde 28.",
-            "Fiyattaki düşüş tokenları ucuzlatıyor. Ama token’ı üreten donanım ucuzlamıyor. Aynı dönemde GPU kiraları da arttı:"
+            "Bir not: Token’ı üreten donanım ucuzlamıyor. Aynı dönemde GPU kiraları da arttı. Buna rağmen token fiyatı düştü: Önbellek ve verimli modeller, pahalanan donanımdan daha fazla token çıkarıyor. Artan GPU kiraları da zam değil, talebin büyüdüğünü gösteriyor."
           ]
         },
         {
@@ -322,8 +326,8 @@
             }
           ],
           "caption": {
-            "gpu": "Token ucuzlarken GPU’ya talep arttı.",
-            "gpunot": "Yalnız en eski kuşak A100 ucuzladı. **Talep, ucuzlayan token’ın arkasından donanıma da yansıyor.**"
+            "gpu": "Donanım pahalandı, token yine de ucuzladı.",
+            "gpunot": "Yalnız en eski kuşak A100 ucuzladı. **Artan kira, zammı değil talebin büyümesini gösteriyor.**"
           }
         }
       ]
@@ -331,14 +335,14 @@
     {
       "id": "fatura",
       "num": "05",
-      "nav": "Kendi faturana bak",
-      "title": "Kendi faturana bak",
+      "nav": "Zam beklerken",
+      "title": "Zam beklerken asıl neye bakmalı?",
       "end": true,
       "blocks": [
         {
           "type": "prose",
           "paragraphs": [
-            "Token fiyatının düşmesi, faturanın küçüleceği anlamına gelmiyor. Ucuzlayan her token yeni bir kullanım alanı açıyor. Bu yüzden asıl bakılması gereken şey birim fiyat değil, toplam harcama ve karşılığında çıkan iş."
+            "Yapay zekaya zam gelecek diye beklemek yerine kendi kullanımına bakmak daha faydalı. Birim fiyat düşüyor. Faturayı büyüten şey, onu daha çok işte kullanmamız. Bu yüzden asıl bakılması gereken toplam harcama ve karşılığında çıkan iş."
           ]
         },
         {
@@ -365,7 +369,7 @@
         {
           "type": "closing",
           "paragraphs": [
-            "Bir şey ucuzlayınca daha az harcamayız, daha çok kullanırız. 1865’te kömürde böyleydi, bugün token’da böyle. Yapay zeka pahalanmıyor; onunla yaptığımız iş büyüyor."
+            "“Şirketler zarar ediyor, zam gelecek” beklentisi sık duyuluyor. Veriler ise tersini gösteriyor: Yapay zeka pahalanmıyor, ucuzluyor. Harcamanın artması, onu çok daha fazla kullandığımızı gösteriyor. 1865’te kömürde böyleydi, bugün token’da böyle."
           ],
           "linkedin": {
             "label": "LinkedIn'de takip et",

@@ -1,33 +1,33 @@
-# Token Ucuzladı, Fatura Büyüdü: Yapay Zekada Jevons Paradoksu
+# Yapay Zeka Pahalanmıyor, Ucuzluyor: Peki Fatura Neden Büyüyor?
 
 Umut Cihan Pehlivan · 14 Aralık 2026 · 4 dk okuma  
 Kaynak: https://ucpehlivan.web.app/yazi/jevons-paradoksu/
 
-![Koyu lacivert zeminde solda büyük harflerle “Token ucuzladı, fatura büyüdü” yazısı; “fatura” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor.](https://ucpehlivan.web.app/yazi/jevons-paradoksu/kapak.webp)
+![Koyu lacivert zeminde solda büyük harflerle “Yapay zeka ucuzluyor” yazısı; “ucuzluyor” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor.](https://ucpehlivan.web.app/yazi/jevons-paradoksu/kapak-2.webp)
 
-**Özet:** Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Aynı dönemde kullanılan token 10 kat arttı, toplam harcama 3 katına çıktı. Bu, Jevons Paradoksu: Bir şey ucuzlayınca daha az harcamayız, onu çok daha fazla kullanırız. Kullanımı patlatan şey ajanlar. Ajanlar insanlardan yaklaşık 10 kat fazla token harcıyor ve bunu önbellek sayesinde karşılanabilir bir maliyetle yapıyor.
+**Özet:** Sık duyulan beklenti: Yapay zeka şirketleri zarar ediyor, bu yüzden yakında zam gelecek. Veriler bunun tersini gösteriyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Yapay zeka pahalanmıyor, ucuzluyor. Toplam harcama yine de 3 katına çıktı. Sebep fiyat değil, kullanım: Kullanılan token 10 kat arttı. Ucuzlayan şeyi daha çok kullanıyoruz (Jevons Paradoksu).
 
-Yapay zeka hakkında sık duyulan bir cümle var: “Bu teknoloji pahalanacak, şirketler zarar ediyor.”
+Yapay zeka hakkında sık duyulan bir beklenti var: “Yapay zeka şirketleri zarar ediyor. Bu fiyatlar sürmez. Yakında zam gelecek.”
 
-Veriler başka bir şey söylüyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık **%71 düştü**. Aynı işi yaptırmak artık çok daha ucuz.
+Veriler bunun tersini gösteriyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık **%71 düştü**. Aynı işi yaptırmak artık çok daha ucuz. Yapay zeka pahalanmıyor, **ucuzluyor**.
 
-Ama fatura küçülmedi. Aynı dönemde toplam harcama **3 katına çıktı**. Çünkü kullanım 10 kat arttı ve artmaya devam ediyor.
+Peki “fatura büyüyor” hissi nereden geliyor? Aynı dönemde toplam harcama gerçekten 3 katına çıktı. Ama sebep fiyat değil. Kullanım 10 kat arttı ve artmaya devam ediyor.
 
-Yapay zeka pahalanmıyor. Onu çok daha fazla kullanıyoruz.
+Kısacası: Birim fiyat düşüyor, kullanım artıyor, harcama da haliyle büyüyor.
 
-## Üç rakam: Fiyat düştü, fatura büyüdü
+## Rakamlar: Fiyat düştü, kullanım arttı
 
-Hesap basit: Fiyat × kullanım = toplam harcama. Fiyat düştü ama kullanım ondan çok daha hızlı arttı.
+Zam beklentisi doğru olsaydı token fiyatı yükselirdi. Tersi oldu. Hesap basit: Fiyat × kullanım = toplam harcama. Fiyat düştü ama kullanım ondan çok daha hızlı arttı.
 
 Kaynak: [a16z Charts of the Week](https://www.a16z.news/p/charts-of-the-week-agents-take-cache) (11 Aralık 2026) ve a16z’nin [X gönderisi](https://x.com/a16z/status/2132135972896936425). Veriler Ornn Data ve OpenRouter’dan. a16z’nin kendi notu: Bu veriler tüm pazarı tam temsil etmiyor, rakamlar yön gösterir.
 
-## Jevons Paradoksu nedir?
+## Ucuzlayınca neden daha çok harcıyoruz? Jevons Paradoksu
 
 1865’te ekonomist **William Jevons** bir şey fark etti: Buhar makineleri kömürü daha verimli yaktıkça İngiltere’nin kömür tüketimi azalmadı, **arttı**.
 
 Sebep şu: Kömür daha verimli kullanılınca buhar gücü ucuzladı. Ucuz buhar gücü yeni fabrikaları, yeni makineleri ve yeni işleri mümkün kıldı. Toplam tüketim büyüdü.
 
-Bugün aynısı token’da oluyor. Fiyat düştükçe ajanlar, uzun belgeler ve daha çok deneme mümkün hâle geliyor.
+Bugün aynısı token’da oluyor. Fiyat düştükçe ajanlar, uzun belgeler ve daha çok deneme mümkün hâle geliyor. Ucuzlayan şeyi daha çok kullanıyoruz.
 
 ## Kullanım neden patladı? Ajanlar
 
@@ -37,11 +37,11 @@ OpenRouter verisine göre ajan olarak sınıflanan API anahtarları, insanlardan
 
 Bu kadar token’ı karşılanabilir yapan şey önbellek (cache). Ajan her turda aynı bağlamı baştan üretmiyor, önceden okunmuş token’ı tekrar kullanıyor. OpenRouter’a göre ajanların girdi token’larının **yüzde 93’ü** önbellekten geliyor. İnsanlarda bu oran yaklaşık yüzde 28.
 
-Fiyattaki düşüş tokenları ucuzlatıyor. Ama token’ı üreten donanım ucuzlamıyor. Aynı dönemde GPU kiraları da arttı:
+Bir not: Token’ı üreten donanım ucuzlamıyor. Aynı dönemde GPU kiraları da arttı. Buna rağmen token fiyatı düştü: Önbellek ve verimli modeller, pahalanan donanımdan daha fazla token çıkarıyor. Artan GPU kiraları da zam değil, talebin büyüdüğünü gösteriyor.
 
-## Kendi faturana bak
+## Zam beklerken asıl neye bakmalı?
 
-Token fiyatının düşmesi, faturanın küçüleceği anlamına gelmiyor. Ucuzlayan her token yeni bir kullanım alanı açıyor. Bu yüzden asıl bakılması gereken şey birim fiyat değil, toplam harcama ve karşılığında çıkan iş.
+Yapay zekaya zam gelecek diye beklemek yerine kendi kullanımına bakmak daha faydalı. Birim fiyat düşüyor. Faturayı büyüten şey, onu daha çok işte kullanmamız. Bu yüzden asıl bakılması gereken toplam harcama ve karşılığında çıkan iş.
 
 Yapay zeka harcamanı kontrol etmek için üç soru:
 
@@ -53,4 +53,4 @@ Yapay zeka harcamanı kontrol etmek için üç soru:
 
 ---
 
-Bir şey ucuzlayınca daha az harcamayız, daha çok kullanırız. 1865’te kömürde böyleydi, bugün token’da böyle. Yapay zeka pahalanmıyor; onunla yaptığımız iş büyüyor.
+“Şirketler zarar ediyor, zam gelecek” beklentisi sık duyuluyor. Veriler ise tersini gösteriyor: Yapay zeka pahalanmıyor, ucuzluyor. Harcamanın artması, onu çok daha fazla kullandığımızı gösteriyor. 1865’te kömürde böyleydi, bugün token’da böyle.
