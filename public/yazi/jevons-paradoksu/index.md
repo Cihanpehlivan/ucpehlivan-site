@@ -3,7 +3,7 @@
 Umut Cihan Pehlivan · 14 Aralık 2026 · 4 dk okuma  
 Kaynak: https://ucpehlivan.web.app/yazi/jevons-paradoksu/
 
-![Koyu lacivert zeminde solda büyük harflerle “Yapay zeka ucuzluyor” yazısı; “ucuzluyor” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor.](https://ucpehlivan.web.app/yazi/jevons-paradoksu/kapak-2.webp)
+![Koyu lacivert zeminde solda büyük harflerle “Yapay zeka ucuzluyor” yazısı ve üstünde “Zam gelmiyor” etiketi; “ucuzluyor” kelimesi mavi. Arkada aşağı inen mavi fiyat çizgisi ve “Token” yazılı altın para, yanında büyüyen para kuleleri. Turuncu gömlekli bıyıklı maskot bir eliyle grafiği gösteriyor, diğer elinde üstü kırmızı çarpıyla çizili “ZAM” etiketi tutuyor.](https://ucpehlivan.web.app/yazi/jevons-paradoksu/kapak-3.webp)
 
 **Özet:** Sık duyulan beklenti: Yapay zeka şirketleri zarar ediyor, bu yüzden yakında zam gelecek. Veriler bunun tersini gösteriyor. Nisan 2026’dan bu yana token başına fiyat yaklaşık %71 düştü. Yapay zeka pahalanmıyor, ucuzluyor. Toplam harcama yine de 3 katına çıktı. Sebep fiyat değil, kullanım: Kullanılan token 10 kat arttı. Ucuzlayan şeyi daha çok kullanıyoruz (Jevons Paradoksu).
 

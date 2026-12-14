@@ -7,8 +7,8 @@
     "seoTitle": "Yapay Zeka Pahalanmıyor, Ucuzluyor",
     "kapakBaslik": "Yapay zeka *ucuzluyor*",
     "description": "“Şirketler zarar ediyor, zam gelecek” deniyor. Veriler tersini gösteriyor: Token fiyatı 8 ayda %71 düştü. Harcamayı büyüten fiyat değil, kullanım.",
-    "ogImage": "/yazi/jevons-paradoksu/og-2.png",
-    "ogImageAlt": "Yapay zeka pahalanmıyor, ucuzluyor: Token fiyatı düşüyor, kullanım artıyor.",
+    "ogImage": "/yazi/jevons-paradoksu/og-3.png",
+    "ogImageAlt": "Yapay zeka ucuzluyor: Bıyıklı maskot düşen fiyat grafiğini gösteriyor, elinde üstü çizili “ZAM” etiketi var.",
     "published": "2026-12-14",
     "updated": "2026-12-14",
     "readingMinutes": 4,
@@ -20,11 +20,11 @@
       "Toplam harcama yine de 3 katına çıktı. Sebep fiyat değil, kullanım: Kullanılan token 10 kat arttı. Ucuzlayan şeyi daha çok kullanıyoruz (Jevons Paradoksu)."
     ],
     "cover": {
-      "src": "/yazi/jevons-paradoksu/kapak-2.webp",
+      "src": "/yazi/jevons-paradoksu/kapak-3.webp",
       "width": 1536,
       "height": 864,
-      "bg": "#141A30",
-      "alt": "Koyu lacivert zeminde solda büyük harflerle “Yapay zeka ucuzluyor” yazısı; “ucuzluyor” kelimesi mavi. Sağda turuncu ceketli, bıyıklı maskot elinde kahve bardağıyla yazıyı gösteriyor."
+      "bg": "#0E1927",
+      "alt": "Koyu lacivert zeminde solda büyük harflerle “Yapay zeka ucuzluyor” yazısı ve üstünde “Zam gelmiyor” etiketi; “ucuzluyor” kelimesi mavi. Arkada aşağı inen mavi fiyat çizgisi ve “Token” yazılı altın para, yanında büyüyen para kuleleri. Turuncu gömlekli bıyıklı maskot bir eliyle grafiği gösteriyor, diğer elinde üstü kırmızı çarpıyla çizili “ZAM” etiketi tutuyor."
     },
     "crumbs": {
       "label": "Sayfa yolu",
